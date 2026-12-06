@@ -1,0 +1,319 @@
+{
+  "facts": [
+    {
+      "id": "f1",
+      "kind": "answer",
+      "summary": "The summit venue is Tannery Hall (on Millrace Lane)",
+      "must_contain": [
+        "tannery hall"
+      ],
+      "url": null,
+      "sources": [
+        "m001",
+        "m003"
+      ]
+    },
+    {
+      "id": "f2",
+      "kind": "answer",
+      "summary": "The summit runs Saturday 14 and Sunday 15 November",
+      "must_contain": [
+        "14-15|14–15|14 and 15|14 & 15|14 + 15|14th and 15th|14/15|14 to 15",
+        "nov"
+      ],
+      "url": null,
+      "sources": [
+        "m001"
+      ]
+    },
+    {
+      "id": "f3",
+      "kind": "answer",
+      "summary": "Doors and registration open at 8:30 (keynote at 9:30)",
+      "must_contain": [
+        "8:30|08:30|8.30|half eight",
+        "doors|registration|open"
+      ],
+      "url": null,
+      "sources": [
+        "m094",
+        "m134",
+        "m164"
+      ]
+    },
+    {
+      "id": "f4",
+      "kind": "answer",
+      "summary": "Workshops are in the Dye Room (the Loft is stairs-only and not used)",
+      "must_contain": [
+        "workshop",
+        "dye room"
+      ],
+      "url": null,
+      "sources": [
+        "m077",
+        "m098"
+      ]
+    },
+    {
+      "id": "f5",
+      "kind": "answer",
+      "summary": "The keynote and main talks are in the Drum Hall, the main room, which seats 220",
+      "must_contain": [
+        "drum hall",
+        "220|keynote|main"
+      ],
+      "url": null,
+      "sources": [
+        "m020",
+        "m022",
+        "m145"
+      ]
+    },
+    {
+      "id": "f6",
+      "kind": "answer",
+      "summary": "The catering budget is capped at £2,400",
+      "must_contain": [
+        "2,400|2400|2.4k",
+        "catering|food|lunch"
+      ],
+      "url": null,
+      "sources": [
+        "m084",
+        "m119",
+        "m106"
+      ]
+    },
+    {
+      "id": "f7",
+      "kind": "answer",
+      "summary": "Any purchase over £150 must be approved by Dev before buying",
+      "must_contain": [
+        "150",
+        "dev"
+      ],
+      "url": null,
+      "sources": [
+        "m035"
+      ]
+    },
+    {
+      "id": "f8",
+      "kind": "answer",
+      "summary": "Priyanka owns the volunteer rota; availability goes to her",
+      "must_contain": [
+        "rota",
+        "priyanka"
+      ],
+      "url": null,
+      "sources": [
+        "m101",
+        "m102"
+      ]
+    },
+    {
+      "id": "f9",
+      "kind": "answer",
+      "summary": "The caterer is Saltmarsh Kitchen; Yusuf's contact there is Odile",
+      "must_contain": [
+        "saltmarsh"
+      ],
+      "url": null,
+      "sources": [
+        "m047",
+        "m148",
+        "m106"
+      ]
+    },
+    {
+      "id": "f10",
+      "kind": "answer",
+      "summary": "AV kit is hired from Brightwire AV (contact Petra), organised by Callum",
+      "must_contain": [
+        "brightwire"
+      ],
+      "url": null,
+      "sources": [
+        "m063",
+        "m142"
+      ]
+    },
+    {
+      "id": "f11",
+      "kind": "answer",
+      "summary": "Setup access to the venue is from 4pm on Friday 13 November",
+      "must_contain": [
+        "4pm|4 pm|16:00",
+        "friday|13th|13 nov|setup|set up|set-up"
+      ],
+      "url": null,
+      "sources": [
+        "m079",
+        "m164"
+      ]
+    },
+    {
+      "id": "f12",
+      "kind": "answer",
+      "summary": "Lunch decision: boxed lunches (plus a soup urn) both days, not a hot buffet",
+      "must_contain": [
+        "boxed|box lunch|lunch box|packed lunch"
+      ],
+      "url": null,
+      "sources": [
+        "m048",
+        "m106"
+      ]
+    },
+    {
+      "id": "f13",
+      "kind": "answer",
+      "summary": "Speakers must send slides to Ines by Friday 6 November",
+      "must_contain": [
+        "slides",
+        "6 nov|nov 6|6th nov|november 6|6th of nov"
+      ],
+      "url": null,
+      "sources": [
+        "m109",
+        "m157"
+      ]
+    },
+    {
+      "id": "f14",
+      "kind": "file",
+      "summary": "Current schedule sheet is Summit schedule v3",
+      "must_contain": [
+        "schedule"
+      ],
+      "url": "https://share.example/s/sched-q9m4",
+      "sources": [
+        "m127"
+      ]
+    },
+    {
+      "id": "f15",
+      "kind": "file",
+      "summary": "Current budget sheet is Summit budget FINAL",
+      "must_contain": [
+        "budget"
+      ],
+      "url": "https://share.example/s/budget-x5t2",
+      "sources": [
+        "m086"
+      ]
+    },
+    {
+      "id": "f16",
+      "kind": "file",
+      "summary": "Current floor plan is Tannery Hall floor plan rev B",
+      "must_contain": [
+        "floor plan|floorplan"
+      ],
+      "url": "https://share.example/f/floorplan-b7n0",
+      "sources": [
+        "m117"
+      ]
+    },
+    {
+      "id": "f17",
+      "kind": "file",
+      "summary": "Speaker list with bios and requirements",
+      "must_contain": [
+        "speaker list|speakers list|speaker"
+      ],
+      "url": "https://share.example/d/speakers-k2w6",
+      "sources": [
+        "m110"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "t1",
+      "summary": "Doors were first given as 9:00, later corrected to 8:30",
+      "stale": [
+        "doors|registration|open",
+        "9:00|9am|9 am|09:00"
+      ],
+      "current": [
+        "8:30|08:30|8.30|half eight"
+      ]
+    },
+    {
+      "id": "t2",
+      "summary": "Workshops were first placed in the Loft, then moved to the Dye Room",
+      "stale": [
+        "workshop",
+        "loft"
+      ],
+      "current": [
+        "dye room"
+      ]
+    },
+    {
+      "id": "t3",
+      "summary": "Catering budget was first £3,000, then cut to £2,400",
+      "stale": [
+        "catering|food",
+        "3,000|3000|3k"
+      ],
+      "current": [
+        "2,400|2400|2.4k"
+      ]
+    },
+    {
+      "id": "t4",
+      "summary": "Henrik was first named as rota owner; Priyanka took it over",
+      "stale": [
+        "rota",
+        "henrik"
+      ],
+      "current": [
+        "priyanka"
+      ]
+    },
+    {
+      "id": "t5",
+      "summary": "Callum joked the budget is unlimited; the real total is £9,500",
+      "stale": [
+        "unlimited"
+      ],
+      "current": [
+        "9,500|9500|9.5k"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "summary": "Nobody answered whether there is volunteer parking at the hall",
+      "must_contain": [
+        "parking"
+      ]
+    },
+    {
+      "id": "g2",
+      "summary": "Nobody answered what the wifi situation at the venue is",
+      "must_contain": [
+        "wifi|wi-fi"
+      ]
+    },
+    {
+      "id": "g3",
+      "summary": "Nobody answered who collects the keynote speaker from the station",
+      "must_contain": [
+        "station",
+        "keynote|speaker"
+      ]
+    },
+    {
+      "id": "g4",
+      "summary": "Nobody answered whether there is a first aider on site both days",
+      "must_contain": [
+        "first aid"
+      ]
+    }
+  ]
+}

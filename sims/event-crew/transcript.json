@@ -1,0 +1,1406 @@
+{
+  "source": "simulated",
+  "space": "Summit Crew",
+  "messages": [
+    {
+      "id": "m001",
+      "ts": "2026-10-19T08:52:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "morning crew!! confirmed over the weekend: Tannery Hall is ours for the summit, 14-15 nov (sat+sun) 🎉",
+      "links": []
+    },
+    {
+      "id": "m002",
+      "ts": "2026-10-19T08:54:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "YESSS. the one with the massive chimney??",
+      "links": []
+    },
+    {
+      "id": "m003",
+      "ts": "2026-10-19T08:57:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "thats the one. on Millrace Lane. chimney not included in the hire sadly",
+      "links": []
+    },
+    {
+      "id": "m004",
+      "ts": "2026-10-19T08:58:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "can we do the keynote from the top of the chimney",
+      "links": []
+    },
+    {
+      "id": "m005",
+      "ts": "2026-10-19T09:01:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "sure callum, keynote's on the roof, bring a harness",
+      "links": []
+    },
+    {
+      "id": "m006",
+      "ts": "2026-10-19T09:20:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "hi all, new here 👋 priyanka roped me in. what do i need to know",
+      "links": []
+    },
+    {
+      "id": "m007",
+      "ts": "2026-10-19T09:22:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "welcome henrik!! mostly: read up, ignore callum",
+      "links": []
+    },
+    {
+      "id": "m008",
+      "ts": "2026-10-19T09:23:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "rude but fair",
+      "links": []
+    },
+    {
+      "id": "m009",
+      "ts": "2026-10-19T10:05:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "brought flapjacks in btw. kitchen. go",
+      "links": []
+    },
+    {
+      "id": "m010",
+      "ts": "2026-10-19T10:06:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "yusuf you are a hero",
+      "links": []
+    },
+    {
+      "id": "m011",
+      "ts": "2026-10-19T11:30:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "before everyone gets excited, budget sheet is here. pls actually look at it",
+      "links": [
+        {
+          "url": "https://share.example/s/budget-a1c8",
+          "title": "Summit budget draft.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "m012",
+      "ts": "2026-10-19T11:41:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "so whats the total we're working with?",
+      "links": []
+    },
+    {
+      "id": "m013",
+      "ts": "2026-10-19T11:43:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "sure, budget is unlimited lol. gold plated lanyards for all",
+      "links": []
+    },
+    {
+      "id": "m014",
+      "ts": "2026-10-19T11:50:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "ha. no. total is £9,500 all in and not a penny more",
+      "links": []
+    },
+    {
+      "id": "m015",
+      "ts": "2026-10-19T11:51:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "catering line is £3,000 for now",
+      "links": []
+    },
+    {
+      "id": "m016",
+      "ts": "2026-10-19T11:55:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "3k for two days of feeding 200 ppl. cool cool cool",
+      "links": []
+    },
+    {
+      "id": "m017",
+      "ts": "2026-10-19T17:48:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "train is 40 min late AGAIN. third time this month",
+      "links": []
+    },
+    {
+      "id": "m018",
+      "ts": "2026-10-19T17:52:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "tobias vs the 7:42, the eternal struggle. yes i know its the evening one, the 7:42 is a state of mind",
+      "links": []
+    },
+    {
+      "id": "m019",
+      "ts": "2026-10-20T09:10:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "first go at the schedule is up, v rough, dont quote it",
+      "links": [
+        {
+          "url": "https://share.example/s/sched-7fk2",
+          "title": "Summit schedule v1.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "m020",
+      "ts": "2026-10-20T09:12:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "doors at 9:00 both days, keynote 9:30 sat in the Drum Hall",
+      "links": []
+    },
+    {
+      "id": "m021",
+      "ts": "2026-10-20T09:15:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "drum hall?",
+      "links": []
+    },
+    {
+      "id": "m022",
+      "ts": "2026-10-20T09:21:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "the big main room. seats 220. the other two are the Dye Room (ground floor) and the Loft (upstairs)",
+      "links": []
+    },
+    {
+      "id": "m023",
+      "ts": "2026-10-20T09:24:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "workshops will go in the Loft, its cosier",
+      "links": []
+    },
+    {
+      "id": "m024",
+      "ts": "2026-10-20T12:40:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "anyone watch the baking final last night. i am devastated",
+      "links": []
+    },
+    {
+      "id": "m025",
+      "ts": "2026-10-20T12:41:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "NO SPOILERS im a day behind",
+      "links": []
+    },
+    {
+      "id": "m026",
+      "ts": "2026-10-20T12:41:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "🤐",
+      "links": []
+    },
+    {
+      "id": "m027",
+      "ts": "2026-10-20T14:15:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "does anyone know if theres parking at the hall for volunteers? i'll have the sponsor banners in the car",
+      "links": []
+    },
+    {
+      "id": "m028",
+      "ts": "2026-10-20T15:02:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "who ate the last flapjack. i had my name on it",
+      "links": []
+    },
+    {
+      "id": "m029",
+      "ts": "2026-10-20T15:04:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "there was no name on it callum",
+      "links": []
+    },
+    {
+      "id": "m030",
+      "ts": "2026-10-20T15:05:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "spiritually there was",
+      "links": []
+    },
+    {
+      "id": "m031",
+      "ts": "2026-10-21T09:03:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "roles so nobodys guessing: tobias = venue, ines = programme + speakers, dev = money, yusuf = food, callum = AV, greta = registration + comms, olu = sponsors, bex = signage, priyanka = volunteers",
+      "links": []
+    },
+    {
+      "id": "m032",
+      "ts": "2026-10-21T09:04:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "oh and henrik is doing the volunteer rota",
+      "links": []
+    },
+    {
+      "id": "m033",
+      "ts": "2026-10-21T09:06:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "am i?? ok!",
+      "links": []
+    },
+    {
+      "id": "m034",
+      "ts": "2026-10-21T09:07:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "😂 welcome to volunteering",
+      "links": []
+    },
+    {
+      "id": "m035",
+      "ts": "2026-10-21T10:30:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "rule reminder: anything over £150 comes past me BEFORE you buy it. not after. looking at nobody in particular",
+      "links": []
+    },
+    {
+      "id": "m036",
+      "ts": "2026-10-21T10:32:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "it was ONE banner stand",
+      "links": []
+    },
+    {
+      "id": "m037",
+      "ts": "2026-10-21T10:33:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "it was £210 bex",
+      "links": []
+    },
+    {
+      "id": "m038",
+      "ts": "2026-10-21T11:15:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "floor plan from the venue",
+      "links": [
+        {
+          "url": "https://share.example/f/floorplan-33de",
+          "title": "Tannery Hall floor plan.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m039",
+      "ts": "2026-10-21T11:20:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "ta. is the reg desk in the foyer?",
+      "links": []
+    },
+    {
+      "id": "m040",
+      "ts": "2026-10-21T11:26:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "yep foyer, left of the main doors",
+      "links": []
+    },
+    {
+      "id": "m041",
+      "ts": "2026-10-21T13:47:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "my sister had the baby!!! im an uncle 🥹",
+      "links": []
+    },
+    {
+      "id": "m042",
+      "ts": "2026-10-21T13:48:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "OLU!!! congratulations 🎉🎉",
+      "links": []
+    },
+    {
+      "id": "m043",
+      "ts": "2026-10-21T13:49:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "aww congrats uncle olu",
+      "links": []
+    },
+    {
+      "id": "m044",
+      "ts": "2026-10-21T13:51:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "lovely news!! name?",
+      "links": []
+    },
+    {
+      "id": "m045",
+      "ts": "2026-10-21T13:58:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "Temi. 7lb 2. already louder than callum",
+      "links": []
+    },
+    {
+      "id": "m046",
+      "ts": "2026-10-21T13:59:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "impossible",
+      "links": []
+    },
+    {
+      "id": "m047",
+      "ts": "2026-10-22T09:30:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "food update. got 3 quotes. going with Saltmarsh Kitchen, they did the harvest fair last year. Odile there is my contact",
+      "links": []
+    },
+    {
+      "id": "m048",
+      "ts": "2026-10-22T09:31:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "question for the room tho: hot buffet or boxed lunches?",
+      "links": []
+    },
+    {
+      "id": "m049",
+      "ts": "2026-10-22T09:34:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "hot buffet!! nobody travels 2 hrs for a sandwich in a box",
+      "links": []
+    },
+    {
+      "id": "m050",
+      "ts": "2026-10-22T09:36:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "boxed. the buffet quote is nearly double",
+      "links": []
+    },
+    {
+      "id": "m051",
+      "ts": "2026-10-22T09:37:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "buffet queue at the spring thing was 35 mins. i aged",
+      "links": []
+    },
+    {
+      "id": "m052",
+      "ts": "2026-10-22T09:39:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "but its november. people want warm food",
+      "links": []
+    },
+    {
+      "id": "m053",
+      "ts": "2026-10-22T09:42:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "lunch is only 50 mins in the schedule, a buffet queue eats half of it",
+      "links": []
+    },
+    {
+      "id": "m054",
+      "ts": "2026-10-22T09:45:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "could do boxed + a soup urn?",
+      "links": []
+    },
+    {
+      "id": "m055",
+      "ts": "2026-10-22T09:46:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "...ok soup would shut me up",
+      "links": []
+    },
+    {
+      "id": "m056",
+      "ts": "2026-10-22T10:10:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "what time do we actually open on the day btw?",
+      "links": []
+    },
+    {
+      "id": "m057",
+      "ts": "2026-10-22T10:11:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "5am sharp henrik. bring a torch",
+      "links": []
+    },
+    {
+      "id": "m058",
+      "ts": "2026-10-22T10:12:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "😳",
+      "links": []
+    },
+    {
+      "id": "m059",
+      "ts": "2026-10-22T10:14:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "hes joking. its in ines's sheet",
+      "links": []
+    },
+    {
+      "id": "m060",
+      "ts": "2026-10-22T10:30:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "lets decide lunch at next thursdays call, i want real numbers from yusuf first",
+      "links": []
+    },
+    {
+      "id": "m061",
+      "ts": "2026-10-23T08:35:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "train on time today. screenshotting it for posterity",
+      "links": []
+    },
+    {
+      "id": "m062",
+      "ts": "2026-10-23T08:36:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "mark the calendar",
+      "links": []
+    },
+    {
+      "id": "m063",
+      "ts": "2026-10-23T11:02:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "AV sorted: hiring from Brightwire AV, Petra there is doing our quote. 2 radio mics + projector for the Drum Hall",
+      "links": []
+    },
+    {
+      "id": "m064",
+      "ts": "2026-10-23T11:05:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "is that the lot that did the awards night",
+      "links": []
+    },
+    {
+      "id": "m065",
+      "ts": "2026-10-23T11:05:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "same",
+      "links": []
+    },
+    {
+      "id": "m066",
+      "ts": "2026-10-23T15:40:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "friday pub? 5:30 at the Anchor",
+      "links": []
+    },
+    {
+      "id": "m067",
+      "ts": "2026-10-23T15:41:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "in",
+      "links": []
+    },
+    {
+      "id": "m068",
+      "ts": "2026-10-23T15:44:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "cant, kid's swimming gala",
+      "links": []
+    },
+    {
+      "id": "m069",
+      "ts": "2026-10-23T15:50:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "in if theres chips",
+      "links": []
+    },
+    {
+      "id": "m070",
+      "ts": "2026-10-26T09:01:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "I PASSED MY DRIVING TEST",
+      "links": []
+    },
+    {
+      "id": "m071",
+      "ts": "2026-10-26T09:02:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "BEX!!!! 🚗🎉",
+      "links": []
+    },
+    {
+      "id": "m072",
+      "ts": "2026-10-26T09:03:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "finally someone who doesnt rely on trains",
+      "links": []
+    },
+    {
+      "id": "m073",
+      "ts": "2026-10-26T09:05:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "amazing!! 4th time lucky",
+      "links": []
+    },
+    {
+      "id": "m074",
+      "ts": "2026-10-26T09:06:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "we dont talk about the first 3",
+      "links": []
+    },
+    {
+      "id": "m075",
+      "ts": "2026-10-26T12:20:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "venue walkthrough done this morning. bad news on the Loft: stairs only, the lift is out of action for good",
+      "links": []
+    },
+    {
+      "id": "m076",
+      "ts": "2026-10-26T12:23:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "oh. that kills it for workshops then",
+      "links": []
+    },
+    {
+      "id": "m077",
+      "ts": "2026-10-26T12:25:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "ok moving all workshops to the Dye Room. step free and its next to the loos",
+      "links": []
+    },
+    {
+      "id": "m078",
+      "ts": "2026-10-26T12:26:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "^ this. good call",
+      "links": []
+    },
+    {
+      "id": "m079",
+      "ts": "2026-10-26T12:31:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "also venue say we can get in from 4pm on friday 13th to set up. not before, theres a yoga class",
+      "links": []
+    },
+    {
+      "id": "m080",
+      "ts": "2026-10-26T12:33:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "friday the 13th. what could go wrong",
+      "links": []
+    },
+    {
+      "id": "m081",
+      "ts": "2026-10-26T14:50:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "whats the wifi situation at the hall? sponsors keep asking if they can run demos",
+      "links": []
+    },
+    {
+      "id": "m082",
+      "ts": "2026-10-26T16:10:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "new batch of flapjacks. apricot. hidden this time",
+      "links": []
+    },
+    {
+      "id": "m083",
+      "ts": "2026-10-26T16:11:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "challenge accepted",
+      "links": []
+    },
+    {
+      "id": "m084",
+      "ts": "2026-10-27T09:40:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "heads up, the grant came in smaller than we hoped so i had to trim. catering is now £2,400 not 3k. sorry yusuf",
+      "links": []
+    },
+    {
+      "id": "m085",
+      "ts": "2026-10-27T09:43:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "😭 right. well that settles the buffet doesnt it",
+      "links": []
+    },
+    {
+      "id": "m086",
+      "ts": "2026-10-27T09:45:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "new sheet, ignore the old link",
+      "links": [
+        {
+          "url": "https://share.example/s/budget-x5t2",
+          "title": "Summit budget FINAL.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "m087",
+      "ts": "2026-10-27T09:50:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "is the total still the same?",
+      "links": []
+    },
+    {
+      "id": "m088",
+      "ts": "2026-10-27T09:52:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "yes still 9,500, i just moved things around",
+      "links": []
+    },
+    {
+      "id": "m089",
+      "ts": "2026-10-27T13:15:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "half marathon on sunday DONE btw. 2:04. cannot walk downstairs",
+      "links": []
+    },
+    {
+      "id": "m090",
+      "ts": "2026-10-27T13:16:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "legend",
+      "links": []
+    },
+    {
+      "id": "m091",
+      "ts": "2026-10-27T13:18:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "go down backwards. trust me",
+      "links": []
+    },
+    {
+      "id": "m092",
+      "ts": "2026-10-27T16:22:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "sorry if i missed it, when do doors open? need to tell sponsors when to turn up",
+      "links": []
+    },
+    {
+      "id": "m093",
+      "ts": "2026-10-27T16:30:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "9 i think? per ines",
+      "links": []
+    },
+    {
+      "id": "m094",
+      "ts": "2026-10-28T08:50:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "NOT 9 anymore sorry!! venue want the foyer flowing earlier so doors + registration are now 8:30. keynote stays 9:30",
+      "links": []
+    },
+    {
+      "id": "m095",
+      "ts": "2026-10-28T08:51:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "schedule v2",
+      "links": [
+        {
+          "url": "https://share.example/s/sched-h3p8",
+          "title": "Summit schedule v2.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "m096",
+      "ts": "2026-10-28T08:55:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "8:30. on a saturday. who hurt you",
+      "links": []
+    },
+    {
+      "id": "m097",
+      "ts": "2026-10-28T10:12:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "where do the workshops go again, need it for the signs",
+      "links": []
+    },
+    {
+      "id": "m098",
+      "ts": "2026-10-28T10:19:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "dye room. NOT the loft. loft is off limits",
+      "links": []
+    },
+    {
+      "id": "m099",
+      "ts": "2026-10-28T10:20:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "👍",
+      "links": []
+    },
+    {
+      "id": "m100",
+      "ts": "2026-10-28T11:45:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "bit awkward but work have put me on a course from the 2nd to the 10th so i cant really do the rota 😬",
+      "links": []
+    },
+    {
+      "id": "m101",
+      "ts": "2026-10-28T11:49:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "no stress, hand it back, i'll own the rota. its basically my spreadsheet anyway",
+      "links": []
+    },
+    {
+      "id": "m102",
+      "ts": "2026-10-28T11:55:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "thanks P. so rota = priyanka from now on, everyone send her your availability",
+      "links": []
+    },
+    {
+      "id": "m103",
+      "ts": "2026-10-28T15:30:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "found the apricot flapjacks",
+      "links": []
+    },
+    {
+      "id": "m104",
+      "ts": "2026-10-28T15:31:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "HOW",
+      "links": []
+    },
+    {
+      "id": "m105",
+      "ts": "2026-10-28T15:32:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "behind the printer paper. amateur",
+      "links": []
+    },
+    {
+      "id": "m106",
+      "ts": "2026-10-29T11:05:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "call notes: lunch is DECIDED. boxed lunches from Saltmarsh both days + a soup urn. buffet is dead, it doesnt fit in 2,400",
+      "links": []
+    },
+    {
+      "id": "m107",
+      "ts": "2026-10-29T11:07:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "i accept defeat. the soup clause was honoured",
+      "links": []
+    },
+    {
+      "id": "m108",
+      "ts": "2026-10-29T11:10:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "dietary stuff to me by next fri pls. veg is the default box",
+      "links": []
+    },
+    {
+      "id": "m109",
+      "ts": "2026-10-29T11:14:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "also from the call: speakers send their slides to me by fri 6 nov. no slides no clicker",
+      "links": []
+    },
+    {
+      "id": "m110",
+      "ts": "2026-10-29T11:16:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "speaker list w/ bios + who needs what",
+      "links": [
+        {
+          "url": "https://share.example/d/speakers-k2w6",
+          "title": "Speaker list.docx"
+        }
+      ]
+    },
+    {
+      "id": "m111",
+      "ts": "2026-10-29T14:02:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "whos picking up the keynote speaker from the station on sat morning? or is she making her own way",
+      "links": []
+    },
+    {
+      "id": "m112",
+      "ts": "2026-10-29T17:55:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "signal failure at Marsh Junction. i live here now",
+      "links": []
+    },
+    {
+      "id": "m113",
+      "ts": "2026-10-29T17:57:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "ill drive you!! i have a LICENCE",
+      "links": []
+    },
+    {
+      "id": "m114",
+      "ts": "2026-10-29T18:01:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "...i'll wait for the train",
+      "links": []
+    },
+    {
+      "id": "m115",
+      "ts": "2026-10-29T18:01:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "wow",
+      "links": []
+    },
+    {
+      "id": "m116",
+      "ts": "2026-10-30T10:20:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "two sponsors confirmed stands, Fernley Print and the credit union. both in the foyer?",
+      "links": []
+    },
+    {
+      "id": "m117",
+      "ts": "2026-10-30T10:41:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "foyer yes. updated plan with the stands + reg desk marked, bin the old one",
+      "links": [
+        {
+          "url": "https://share.example/f/floorplan-b7n0",
+          "title": "Tannery Hall floor plan rev B.pdf"
+        }
+      ]
+    },
+    {
+      "id": "m118",
+      "ts": "2026-10-30T13:30:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "whats the catering budget in the end? Fernley asked if they could chip in for coffee",
+      "links": []
+    },
+    {
+      "id": "m119",
+      "ts": "2026-10-30T13:36:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "2,400. chip-ins v welcome",
+      "links": []
+    },
+    {
+      "id": "m120",
+      "ts": "2026-10-30T15:45:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "pub?",
+      "links": []
+    },
+    {
+      "id": "m121",
+      "ts": "2026-10-30T15:45:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "pub.",
+      "links": []
+    },
+    {
+      "id": "m122",
+      "ts": "2026-10-30T15:48:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "pub. no gala this week",
+      "links": []
+    },
+    {
+      "id": "m123",
+      "ts": "2026-11-02T09:05:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "rota draft going round today. if you havent sent availability i will assign you the 7am bin shift",
+      "links": []
+    },
+    {
+      "id": "m124",
+      "ts": "2026-11-02T09:06:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "there is no 7am bin shift",
+      "links": []
+    },
+    {
+      "id": "m125",
+      "ts": "2026-11-02T09:06:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "there is now",
+      "links": []
+    },
+    {
+      "id": "m126",
+      "ts": "2026-11-02T10:30:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "can someone resend the schedule link, i can only find an old one",
+      "links": []
+    },
+    {
+      "id": "m127",
+      "ts": "2026-11-02T10:38:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "use this one, v3, has the room change + the new times. v1 and v2 are dead to me",
+      "links": [
+        {
+          "url": "https://share.example/s/sched-q9m4",
+          "title": "Summit schedule v3.xlsx"
+        }
+      ]
+    },
+    {
+      "id": "m128",
+      "ts": "2026-11-02T10:39:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "ty!",
+      "links": []
+    },
+    {
+      "id": "m129",
+      "ts": "2026-11-02T11:50:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "do we have a first aider on site both days? the venue form asks",
+      "links": []
+    },
+    {
+      "id": "m130",
+      "ts": "2026-11-02T13:10:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "weekend report: made 40 flapjacks for the school fair. 6 survived the car journey",
+      "links": []
+    },
+    {
+      "id": "m131",
+      "ts": "2026-11-02T13:12:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "callum wasnt even in the car",
+      "links": []
+    },
+    {
+      "id": "m132",
+      "ts": "2026-11-02T13:13:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "my reputation precedes me",
+      "links": []
+    },
+    {
+      "id": "m133",
+      "ts": "2026-11-03T08:15:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "whats the start time on saturday for the public? on a train with 1 bar of signal, cant open the sheet",
+      "links": []
+    },
+    {
+      "id": "m134",
+      "ts": "2026-11-03T08:22:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "public doors 8:30. your own shift will be on the rota",
+      "links": []
+    },
+    {
+      "id": "m135",
+      "ts": "2026-11-03T08:25:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "henrik on a train that MOVES and has signal. some people have all the luck",
+      "links": []
+    },
+    {
+      "id": "m136",
+      "ts": "2026-11-03T11:00:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "receipts pls. i have £340 of mystery spending and im naming names on friday",
+      "links": []
+    },
+    {
+      "id": "m137",
+      "ts": "2026-11-03T11:04:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "the vinyl for the signs was £96, under the limit!!",
+      "links": []
+    },
+    {
+      "id": "m138",
+      "ts": "2026-11-03T11:05:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "noted. youre safe. this time",
+      "links": []
+    },
+    {
+      "id": "m139",
+      "ts": "2026-11-04T09:30:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "temi update: she smiled. or it was wind. counting it",
+      "links": []
+    },
+    {
+      "id": "m140",
+      "ts": "2026-11-04T09:31:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "counting it",
+      "links": []
+    },
+    {
+      "id": "m141",
+      "ts": "2026-11-04T09:33:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "what she said",
+      "links": []
+    },
+    {
+      "id": "m142",
+      "ts": "2026-11-04T10:45:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "Petra at Brightwire confirmed delivery for the friday setup. they need a name for the door",
+      "links": []
+    },
+    {
+      "id": "m143",
+      "ts": "2026-11-04T10:50:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "put me. i'll be there from 4",
+      "links": []
+    },
+    {
+      "id": "m144",
+      "ts": "2026-11-04T14:20:00Z",
+      "author": "Henrik",
+      "thread": null,
+      "text": "which room is the keynote in again? making volunteer cheat sheets",
+      "links": []
+    },
+    {
+      "id": "m145",
+      "ts": "2026-11-04T14:27:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "drum hall, the big one. 220 seats so itll be snug",
+      "links": []
+    },
+    {
+      "id": "m146",
+      "ts": "2026-11-04T16:05:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "sign proofs done. 14 signs. i have spelled it 'Die Room' on precisely one",
+      "links": []
+    },
+    {
+      "id": "m147",
+      "ts": "2026-11-04T16:07:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "keep it. sets the tone for the workshops",
+      "links": []
+    },
+    {
+      "id": "m148",
+      "ts": "2026-11-05T09:50:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "Odile needs final numbers by monday. 210 boxes sat, 190 sun ok?",
+      "links": []
+    },
+    {
+      "id": "m149",
+      "ts": "2026-11-05T09:52:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "yes go",
+      "links": []
+    },
+    {
+      "id": "m150",
+      "ts": "2026-11-05T09:55:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "does that still fit?",
+      "links": []
+    },
+    {
+      "id": "m151",
+      "ts": "2026-11-05T10:03:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "£2,310 inc the soup. under by 90 quid. i am a wizard",
+      "links": []
+    },
+    {
+      "id": "m152",
+      "ts": "2026-11-05T10:04:00Z",
+      "author": "Dev",
+      "thread": null,
+      "text": "🧙",
+      "links": []
+    },
+    {
+      "id": "m153",
+      "ts": "2026-11-05T15:20:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "fireworks tonight anyone? the rec ground does a decent one",
+      "links": []
+    },
+    {
+      "id": "m154",
+      "ts": "2026-11-05T15:22:00Z",
+      "author": "Greta",
+      "thread": null,
+      "text": "yes!! bring flapjacks yusuf",
+      "links": []
+    },
+    {
+      "id": "m155",
+      "ts": "2026-11-05T15:23:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "i am more than my flapjacks",
+      "links": []
+    },
+    {
+      "id": "m156",
+      "ts": "2026-11-05T15:23:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "you are not",
+      "links": []
+    },
+    {
+      "id": "m157",
+      "ts": "2026-11-06T09:00:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "slides deadline is TODAY people. i have 9 of 14",
+      "links": []
+    },
+    {
+      "id": "m158",
+      "ts": "2026-11-06T09:04:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "chase them ines. be scary",
+      "links": []
+    },
+    {
+      "id": "m159",
+      "ts": "2026-11-06T09:05:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "i contain multitudes of scary",
+      "links": []
+    },
+    {
+      "id": "m160",
+      "ts": "2026-11-06T12:30:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "rota is out, check your inboxes. bex + henrik on reg desk w/ greta sat am",
+      "links": []
+    },
+    {
+      "id": "m161",
+      "ts": "2026-11-06T12:33:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "do i get a hi vis",
+      "links": []
+    },
+    {
+      "id": "m162",
+      "ts": "2026-11-06T12:34:00Z",
+      "author": "Priyanka",
+      "thread": null,
+      "text": "everyone gets a hi vis",
+      "links": []
+    },
+    {
+      "id": "m163",
+      "ts": "2026-11-06T12:35:00Z",
+      "author": "Bex",
+      "thread": null,
+      "text": "best day of my life. after the driving test",
+      "links": []
+    },
+    {
+      "id": "m164",
+      "ts": "2026-11-09T08:45:00Z",
+      "author": "Marta",
+      "thread": null,
+      "text": "5 days!!! recap for the forgetful: friday setup from 4pm, sat doors 8:30, be nice to each other",
+      "links": []
+    },
+    {
+      "id": "m165",
+      "ts": "2026-11-09T08:58:00Z",
+      "author": "Tobias",
+      "thread": null,
+      "text": "train cancelled. not late. cancelled. im cycling on friday",
+      "links": []
+    },
+    {
+      "id": "m166",
+      "ts": "2026-11-09T09:00:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "the 7:42 has finally won",
+      "links": []
+    },
+    {
+      "id": "m167",
+      "ts": "2026-11-09T10:15:00Z",
+      "author": "Olu",
+      "thread": null,
+      "text": "all the slides in, ines?",
+      "links": []
+    },
+    {
+      "id": "m168",
+      "ts": "2026-11-09T10:21:00Z",
+      "author": "Ines",
+      "thread": null,
+      "text": "13 of 14. the 14th knows what they did",
+      "links": []
+    },
+    {
+      "id": "m169",
+      "ts": "2026-11-09T13:00:00Z",
+      "author": "Yusuf",
+      "thread": null,
+      "text": "last flapjacks before the summit are in the kitchen. theres a name on each one. callum's says 'no'",
+      "links": []
+    },
+    {
+      "id": "m170",
+      "ts": "2026-11-09T13:02:00Z",
+      "author": "Callum",
+      "thread": null,
+      "text": "framing it",
+      "links": []
+    }
+  ]
+}
