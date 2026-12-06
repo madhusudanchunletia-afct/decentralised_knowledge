@@ -1,0 +1,376 @@
+{
+  "cards": [
+    {
+      "kind": "answer",
+      "question": "How do I get access to the warehouse (Larder)?",
+      "answer": "Request the role analyst_ro on Larder in Gatekeeper (the access portal), not via a ticket. Kwame approves, usually the same day, worst case the next morning.",
+      "url": null,
+      "sources": [
+        "m001",
+        "m004",
+        "m005",
+        "m046"
+      ],
+      "people": [
+        "Odile",
+        "Kwame",
+        "Leena"
+      ],
+      "as_of": "2026-11-16T09:12:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the warehouse access how-to?",
+      "answer": "Warehouse access how-to (v2). It replaces the old ticket-based doc, which is archived.",
+      "url": "https://docs.example/dp/access-howto-v2",
+      "sources": [
+        "m044",
+        "m047",
+        "m102"
+      ],
+      "people": [
+        "Kwame"
+      ],
+      "as_of": "2026-11-25T09:14:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How do contractors get read access to Larder?",
+      "answer": "Same process as staff: request analyst_ro in Gatekeeper, Kwame approves. Contractors must name their line manager in the justification box, otherwise the request is bounced.",
+      "url": null,
+      "sources": [
+        "m045",
+        "m046",
+        "m047"
+      ],
+      "people": [
+        "Bashir",
+        "Leena",
+        "Kwame"
+      ],
+      "as_of": "2026-11-16T09:25:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Can I request warehouse access on behalf of a new joiner such as an intern?",
+      "answer": "No. They request analyst_ro themselves in Gatekeeper once their account exists; you cannot request on someone else's behalf.",
+      "url": null,
+      "sources": [
+        "m100",
+        "m101"
+      ],
+      "people": [
+        "Leena",
+        "Kwame"
+      ],
+      "as_of": "2026-11-25T09:08:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "When does nightly_core_load run and when are dashboards fresh?",
+      "answer": "nightly_core_load starts at 02:30 UTC and is usually done by about 04:15. Lumen extracts refresh at 06:00 UTC daily, so dashboards are complete up to yesterday (UTC), never today.",
+      "url": null,
+      "sources": [
+        "m006",
+        "m009",
+        "m010",
+        "m012"
+      ],
+      "people": [
+        "Leena",
+        "Ingrid",
+        "Kwame"
+      ],
+      "as_of": "2026-11-09T11:09:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Where can I create scratch tables?",
+      "answer": "In the sandbox schema, named sandbox.<yourname>_whatever. Anyone with analyst_ro can write there.",
+      "url": null,
+      "sources": [
+        "m013",
+        "m014"
+      ],
+      "people": [
+        "Odile",
+        "Tomasz"
+      ],
+      "as_of": "2026-11-09T14:22:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Which table should I use for daily revenue?",
+      "answer": "Use mart.fct_revenue_daily (one row per store per event_date, with gross_revenue, refunds and net_revenue columns). mart.orders_summary is deprecated, handles refunds inconsistently, and is dropped on 18 Dec. Use net_revenue for revenue net of refunds.",
+      "url": null,
+      "sources": [
+        "m017",
+        "m021",
+        "m022",
+        "m103",
+        "m104",
+        "m105"
+      ],
+      "people": [
+        "Bashir",
+        "Ingrid",
+        "Odile",
+        "Leena"
+      ],
+      "as_of": "2026-11-25T13:33:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the column mapping from mart.orders_summary to mart.fct_revenue_daily?",
+      "answer": "revenue -> net_revenue and order_dt -> event_date. These were the only two that caused trouble when moving Exec Weekly over; there is no official mapping doc.",
+      "url": null,
+      "sources": [
+        "m023",
+        "m024"
+      ],
+      "people": [
+        "Bashir",
+        "Leena"
+      ],
+      "as_of": "2026-11-11T09:30:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What naming conventions apply to staging and mart models?",
+      "answer": "Staging models are stg_<source>__<entity> with a double underscore between source and entity (e.g. stg_loyalty__members, stg_pos_legacy__transactions), so the end of the source name is clear even when it contains underscores. Marts are prefixed fct_ or dim_, everything is snake_case, with no abbreviations like 'cust'. Column suffixes: _at for timestamps, _date for dates, is_ for booleans.",
+      "url": null,
+      "sources": [
+        "m025",
+        "m026",
+        "m027",
+        "m028",
+        "m030",
+        "m095",
+        "m096"
+      ],
+      "people": [
+        "Odile",
+        "Tomasz",
+        "Leena",
+        "Ingrid",
+        "Bashir"
+      ],
+      "as_of": "2026-11-24T10:38:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where are the naming conventions documented?",
+      "answer": "Naming conventions doc, including column suffix rules.",
+      "url": "https://docs.example/dp/naming-conventions",
+      "sources": [
+        "m028",
+        "m097"
+      ],
+      "people": [
+        "Ingrid",
+        "Odile"
+      ],
+      "as_of": "2026-11-24T10:39:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How do I rerun a failed Heron job for a past day?",
+      "answer": "Do not use 'Trigger': it starts a fresh run for today's date and the failed day stays broken. In the Heron UI open the failed run and choose Clear & rerun, or use the CLI: heron rerun <job> --date <date>. The --date is the logical date (the day the data is for), not the day you run it. Marts built off a rerun ingest do not rebuild by themselves, so rerun downstream jobs too.",
+      "url": null,
+      "sources": [
+        "m031",
+        "m032",
+        "m033",
+        "m034",
+        "m078",
+        "m079",
+        "m080"
+      ],
+      "people": [
+        "Bashir",
+        "Tomasz",
+        "Kwame",
+        "Odile",
+        "Leena"
+      ],
+      "as_of": "2026-11-20T09:06:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How do I rerun just one failed task instead of the whole job?",
+      "answer": "Use heron rerun <job> --date <date> --from-task <task>, which starts at that task and skips everything before it. In the UI, click the failed task and choose Clear & rerun. See 'partial reruns' in the runbook.",
+      "url": null,
+      "sources": [
+        "m106",
+        "m107",
+        "m108"
+      ],
+      "people": [
+        "Leena",
+        "Tomasz",
+        "Kwame"
+      ],
+      "as_of": "2026-11-26T08:59:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the Heron rerun runbook?",
+      "answer": "Heron rerun runbook. It replaces the old 'Rerunning jobs' page, which is obsolete.",
+      "url": "https://docs.example/runbooks/heron-rerun-2026",
+      "sources": [
+        "m048",
+        "m080",
+        "m108"
+      ],
+      "people": [
+        "Ingrid",
+        "Tomasz",
+        "Kwame"
+      ],
+      "as_of": "2026-11-26T08:59:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What are the rules for backfilling more than 7 days of data?",
+      "answer": "Backfills longer than 7 days need Ingrid's OK first and must run in the backfill_queue pool, which is capped at 2 concurrent tasks so it cannot starve the nightly. Do not loop heron rerun over many days. Command shape: heron backfill <job> --start <date> --end <date> --pool backfill_queue.",
+      "url": null,
+      "sources": [
+        "m088",
+        "m089",
+        "m090",
+        "m092"
+      ],
+      "people": [
+        "Bashir",
+        "Tomasz",
+        "Ingrid",
+        "Kwame"
+      ],
+      "as_of": "2026-11-23T11:19:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Where do I find customer email, and how do I get access?",
+      "answer": "It is deliberately not in dim_customer; PII lives in restricted.dim_customer_pii. You need the pii_reader role, requested in Gatekeeper like analyst_ro, but Ingrid approves it and will ask what it is for. Do not copy emails into sandbox tables.",
+      "url": null,
+      "sources": [
+        "m069",
+        "m070",
+        "m071"
+      ],
+      "people": [
+        "Bashir",
+        "Leena",
+        "Ingrid"
+      ],
+      "as_of": "2026-11-18T14:25:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How long is data kept in the raw schema?",
+      "answer": "180 days. The lifecycle rule was raised from 90 days in September after audit asked for it.",
+      "url": null,
+      "sources": [
+        "m041",
+        "m042",
+        "m093"
+      ],
+      "people": [
+        "Leena",
+        "Tomasz",
+        "Kwame"
+      ],
+      "as_of": "2026-11-24T09:15:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Who owns the Exec Weekly dashboard in Lumen?",
+      "answer": "Leena owns it now (handed over from Bashir); ping her for anything on Exec Weekly.",
+      "url": null,
+      "sources": [
+        "m039",
+        "m085",
+        "m086"
+      ],
+      "people": [
+        "Odile",
+        "Bashir",
+        "Leena"
+      ],
+      "as_of": "2026-11-23T09:35:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What caused the duplicate revenue rows on 17 Nov and how was it fixed?",
+      "answer": "The payments load step was a plain INSERT, so any second attempt (connector retry or rerun) appended the same batch again. It was fixed by changing the load to a MERGE keyed on payment_id + event_date, so replays overwrite instead of append. SELECT DISTINCT was rejected as a workaround.",
+      "url": null,
+      "sources": [
+        "m051",
+        "m056",
+        "m057",
+        "m059",
+        "m061",
+        "m066"
+      ],
+      "people": [
+        "Leena",
+        "Ingrid",
+        "Kwame"
+      ],
+      "as_of": "2026-11-18T10:02:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the postmortem for the duplicate revenue rows?",
+      "answer": "Postmortem: duplicate revenue rows 17 Nov, with action items.",
+      "url": "https://docs.example/incidents/2026-11-17-revenue-duplicates",
+      "sources": [
+        "m066"
+      ],
+      "people": [
+        "Ingrid"
+      ],
+      "as_of": "2026-11-18T10:02:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the Q4 on-call rota and how do I swap?",
+      "answer": "Data platform on-call rota Q4. To swap, edit the sheet and tell the other person.",
+      "url": "https://docs.example/dp/oncall-rota-q4",
+      "sources": [
+        "m081"
+      ],
+      "people": [
+        "Ingrid"
+      ],
+      "as_of": "2026-11-20T11:00:00Z"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "Is the sandbox schema auto-purged, or can tables be left there indefinitely?",
+      "sources": [
+        "m015"
+      ]
+    },
+    {
+      "question": "Who approves raising the Larder compute quota?",
+      "sources": [
+        "m038"
+      ]
+    },
+    {
+      "question": "Is there a date for the Heron v3 upgrade?",
+      "sources": [
+        "m049"
+      ]
+    },
+    {
+      "question": "Why does dim_store have 3 rows with a null region, and is that expected?",
+      "sources": [
+        "m098"
+      ]
+    }
+  ],
+  "dropped": []
+}

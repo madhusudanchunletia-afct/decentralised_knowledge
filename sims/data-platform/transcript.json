@@ -1,0 +1,978 @@
+{
+  "source": "simulated",
+  "space": "Data Platform Team",
+  "messages": [
+    {
+      "id": "m001",
+      "ts": "2026-11-09T09:12:00Z",
+      "author": "Odile",
+      "thread": "t1",
+      "text": "morning all — first proper week on the team. how do I actually get access to the warehouse? I can log into Lumen fine but Larder just says 'no role assigned'",
+      "links": []
+    },
+    {
+      "id": "m002",
+      "ts": "2026-11-09T09:20:00Z",
+      "author": "Bashir",
+      "thread": "t1",
+      "text": "there's a doc for that somewhere, 1 sec",
+      "links": []
+    },
+    {
+      "id": "m003",
+      "ts": "2026-11-09T09:24:00Z",
+      "author": "Bashir",
+      "thread": "t1",
+      "text": "here. tl;dr you file a ticket with infra I think",
+      "links": [
+        {
+          "url": "https://docs.example/dp/access-howto",
+          "title": "Warehouse access how-to"
+        }
+      ]
+    },
+    {
+      "id": "m004",
+      "ts": "2026-11-09T09:41:00Z",
+      "author": "Kwame",
+      "thread": "t1",
+      "text": "not a ticket anymore. go to Gatekeeper (the access portal) and request the role analyst_ro on Larder. it comes to me for approval, usually same day, worst case next morning",
+      "links": []
+    },
+    {
+      "id": "m005",
+      "ts": "2026-11-09T09:50:00Z",
+      "author": "Kwame",
+      "thread": "t1",
+      "text": "approved. btw that doc Bashir linked is out of date, it still talks about tickets. I'll rewrite it this wk",
+      "links": []
+    },
+    {
+      "id": "m006",
+      "ts": "2026-11-09T10:30:00Z",
+      "author": "Leena",
+      "thread": "t2",
+      "text": "q: what time does nightly_core_load kick off these days? need to tell finance when the numbers are 'final'",
+      "links": []
+    },
+    {
+      "id": "m007",
+      "ts": "2026-11-09T10:34:00Z",
+      "author": "Tomasz",
+      "thread": "t2",
+      "text": "01:00 UTC, has been forever",
+      "links": []
+    },
+    {
+      "id": "m008",
+      "ts": "2026-11-09T10:36:00Z",
+      "author": "Leena",
+      "thread": "t2",
+      "text": "ok and Lumen picks it up when?",
+      "links": []
+    },
+    {
+      "id": "m009",
+      "ts": "2026-11-09T10:52:00Z",
+      "author": "Ingrid",
+      "thread": "t2",
+      "text": "Lumen extracts refresh at 06:00 UTC every day. So anything on a dashboard is complete up to yesterday (UTC), never today. Finance keep forgetting this.",
+      "links": []
+    },
+    {
+      "id": "m010",
+      "ts": "2026-11-09T11:05:00Z",
+      "author": "Kwame",
+      "thread": "t2",
+      "text": "small correction on the start time — I moved nightly_core_load to 02:30 UTC last week. the upstream payments export kept landing late and we were loading half a file. so 02:30 UTC now, usually done by about 04:15",
+      "links": []
+    },
+    {
+      "id": "m011",
+      "ts": "2026-11-09T11:07:00Z",
+      "author": "Tomasz",
+      "thread": "t2",
+      "text": "ah right, forgot that went in. ignore me",
+      "links": []
+    },
+    {
+      "id": "m012",
+      "ts": "2026-11-09T11:09:00Z",
+      "author": "Leena",
+      "thread": "t2",
+      "text": "👍 so 02:30 start, dashboards fresh after the 06:00 refresh. will tell them",
+      "links": []
+    },
+    {
+      "id": "m013",
+      "ts": "2026-11-09T14:15:00Z",
+      "author": "Odile",
+      "thread": "t3",
+      "text": "another newbie one: is there somewhere I can create scratch tables without breaking anything?",
+      "links": []
+    },
+    {
+      "id": "m014",
+      "ts": "2026-11-09T14:22:00Z",
+      "author": "Tomasz",
+      "thread": "t3",
+      "text": "sandbox schema. convention is sandbox.<yourname>_whatever. anyone with analyst_ro can write there",
+      "links": []
+    },
+    {
+      "id": "m015",
+      "ts": "2026-11-09T14:25:00Z",
+      "author": "Odile",
+      "thread": "t3",
+      "text": "nice. does the sandbox get auto-purged at some point or can I leave stuff in there indefinitely?",
+      "links": []
+    },
+    {
+      "id": "m016",
+      "ts": "2026-11-09T14:31:00Z",
+      "author": "Tomasz",
+      "thread": "t3",
+      "text": "no idea about purging tbh. someone else?",
+      "links": []
+    },
+    {
+      "id": "m017",
+      "ts": "2026-11-10T09:40:00Z",
+      "author": "Bashir",
+      "thread": "t4",
+      "text": "which table should I be using for daily revenue? building the Q4 pacing view",
+      "links": []
+    },
+    {
+      "id": "m018",
+      "ts": "2026-11-10T09:46:00Z",
+      "author": "Tomasz",
+      "thread": "t4",
+      "text": "mart.orders_summary has revenue by day, most of the old dashboards sit on it",
+      "links": []
+    },
+    {
+      "id": "m019",
+      "ts": "2026-11-10T10:15:00Z",
+      "author": "Leena",
+      "thread": "t4",
+      "text": "hmm wait, is orders_summary net or gross of refunds? I can never remember",
+      "links": []
+    },
+    {
+      "id": "m020",
+      "ts": "2026-11-10T10:19:00Z",
+      "author": "Tomasz",
+      "thread": "t4",
+      "text": "gross I think.. no, net. actually not sure, it predates me",
+      "links": []
+    },
+    {
+      "id": "m021",
+      "ts": "2026-11-11T08:58:00Z",
+      "author": "Ingrid",
+      "thread": "t4",
+      "text": "Please don't build anything new on mart.orders_summary. It's deprecated — refunds are handled inconsistently in it (which is why nobody can answer Leena's question). Use mart.fct_revenue_daily: one row per store per event_date, with gross_revenue, refunds and net_revenue as separate columns.",
+      "links": []
+    },
+    {
+      "id": "m022",
+      "ts": "2026-11-11T09:00:00Z",
+      "author": "Ingrid",
+      "thread": "t4",
+      "text": "orders_summary gets dropped on 18 Dec. I'll post a reminder nearer the time.",
+      "links": []
+    },
+    {
+      "id": "m023",
+      "ts": "2026-11-11T09:14:00Z",
+      "author": "Bashir",
+      "thread": "t4",
+      "text": "ok switching. is there a column mapping anywhere?",
+      "links": []
+    },
+    {
+      "id": "m024",
+      "ts": "2026-11-11T09:30:00Z",
+      "author": "Leena",
+      "thread": "t4",
+      "text": "not a doc, but revenue -> net_revenue and order_dt -> event_date. those are the only two that bit me when I moved Exec Weekly over",
+      "links": []
+    },
+    {
+      "id": "m025",
+      "ts": "2026-11-11T11:10:00Z",
+      "author": "Odile",
+      "thread": "t5",
+      "text": "naming q — I'm adding a staging model for the new loyalty feed. is stg_loyalty_members ok?",
+      "links": []
+    },
+    {
+      "id": "m026",
+      "ts": "2026-11-11T11:16:00Z",
+      "author": "Tomasz",
+      "thread": "t5",
+      "text": "almost. pattern is stg_<source>__<entity>, with a double underscore between source and entity. so stg_loyalty__members",
+      "links": []
+    },
+    {
+      "id": "m027",
+      "ts": "2026-11-11T11:20:00Z",
+      "author": "Leena",
+      "thread": "t5",
+      "text": "and marts are prefixed fct_ or dim_, everythng snake_case, no abbreviations like 'cust'",
+      "links": []
+    },
+    {
+      "id": "m028",
+      "ts": "2026-11-11T11:34:00Z",
+      "author": "Ingrid",
+      "thread": "t5",
+      "text": "It's all in here, including the column suffix rules (_at for timestamps, _date for dates, is_ for booleans).",
+      "links": [
+        {
+          "url": "https://docs.example/dp/naming-conventions",
+          "title": "Naming conventions"
+        }
+      ]
+    },
+    {
+      "id": "m029",
+      "ts": "2026-11-11T11:36:00Z",
+      "author": "Odile",
+      "thread": "t5",
+      "text": "the double underscore looks like a typo lol but ok",
+      "links": []
+    },
+    {
+      "id": "m030",
+      "ts": "2026-11-11T11:41:00Z",
+      "author": "Tomasz",
+      "thread": "t5",
+      "text": "it's so you can tell where the source name ends when the source itself has underscores, eg stg_pos_legacy__transactions",
+      "links": []
+    },
+    {
+      "id": "m031",
+      "ts": "2026-11-12T08:20:00Z",
+      "author": "Bashir",
+      "thread": "t6",
+      "text": "store_traffic_hourly failed overnight (some timeout). how do I rerun it? do i just trigger it again from the UI?",
+      "links": []
+    },
+    {
+      "id": "m032",
+      "ts": "2026-11-12T08:27:00Z",
+      "author": "Tomasz",
+      "thread": "t6",
+      "text": "don't hit 'Trigger' — that starts a fresh run for *today's* date and yesterday stays broken. you want to rerun the failed run itself",
+      "links": []
+    },
+    {
+      "id": "m033",
+      "ts": "2026-11-12T08:29:00Z",
+      "author": "Tomasz",
+      "thread": "t6",
+      "text": "in the Heron UI: open the failed run → Clear & rerun. or from the cli: heron rerun store_traffic_hourly --date 2026-11-11",
+      "links": []
+    },
+    {
+      "id": "m034",
+      "ts": "2026-11-12T08:35:00Z",
+      "author": "Kwame",
+      "thread": "t6",
+      "text": "and the --date is the logical date (the day the data is for), not the day you're running it. everyone gets this wrong once",
+      "links": []
+    },
+    {
+      "id": "m035",
+      "ts": "2026-11-12T08:52:00Z",
+      "author": "Bashir",
+      "thread": "t6",
+      "text": "worked, green. is this written down anywhere?",
+      "links": []
+    },
+    {
+      "id": "m036",
+      "ts": "2026-11-12T08:58:00Z",
+      "author": "Tomasz",
+      "thread": "t6",
+      "text": "sort of. it's from the old scheduler days though so the commands are different",
+      "links": [
+        {
+          "url": "https://docs.example/runbooks/rerun-jobs-old",
+          "title": "Rerunning jobs (runbook)"
+        }
+      ]
+    },
+    {
+      "id": "m037",
+      "ts": "2026-11-12T09:05:00Z",
+      "author": "Ingrid",
+      "thread": "t6",
+      "text": "That page is embarrassing. I'll get it rewritten for Heron.",
+      "links": []
+    },
+    {
+      "id": "m038",
+      "ts": "2026-11-12T13:40:00Z",
+      "author": "Leena",
+      "thread": null,
+      "text": "does anyone know who approves raising the Larder compute quota? we hit the cap twice this month on the finance workspace and queries just queue",
+      "links": []
+    },
+    {
+      "id": "m039",
+      "ts": "2026-11-13T09:30:00Z",
+      "author": "Odile",
+      "thread": "t7",
+      "text": "who owns the Exec Weekly dashboard in Lumen? there's a typo in a tile title and I dont have edit",
+      "links": []
+    },
+    {
+      "id": "m040",
+      "ts": "2026-11-13T09:36:00Z",
+      "author": "Tomasz",
+      "thread": "t7",
+      "text": "Bashir owns Exec Weekly, he built it",
+      "links": []
+    },
+    {
+      "id": "m041",
+      "ts": "2026-11-13T10:48:00Z",
+      "author": "Leena",
+      "thread": "t8",
+      "text": "how far back does the raw. schema go? want to reprocess august loyalty events",
+      "links": []
+    },
+    {
+      "id": "m042",
+      "ts": "2026-11-13T10:55:00Z",
+      "author": "Tomasz",
+      "thread": "t8",
+      "text": "raw is kept 90 days and then the lifecycle rule deletes it. so august is mostly gone I'm afraid",
+      "links": []
+    },
+    {
+      "id": "m043",
+      "ts": "2026-11-13T10:57:00Z",
+      "author": "Leena",
+      "thread": "t8",
+      "text": "ugh. ok, might have to ask the vendor to resend",
+      "links": []
+    },
+    {
+      "id": "m044",
+      "ts": "2026-11-13T15:20:00Z",
+      "author": "Kwame",
+      "thread": "t1",
+      "text": "rewrote the access doc, new link below. the old one is archived, please use this from now on",
+      "links": [
+        {
+          "url": "https://docs.example/dp/access-howto-v2",
+          "title": "Warehouse access how-to (v2)"
+        }
+      ]
+    },
+    {
+      "id": "m045",
+      "ts": "2026-11-16T09:05:00Z",
+      "author": "Bashir",
+      "thread": "t9",
+      "text": "we have a contractor starting on the pricing project this week. how does she get read access to larder? same process as for us?",
+      "links": []
+    },
+    {
+      "id": "m046",
+      "ts": "2026-11-16T09:12:00Z",
+      "author": "Leena",
+      "thread": "t9",
+      "text": "Gatekeeper → request analyst_ro, Kwame approves. same for contractors afaik",
+      "links": []
+    },
+    {
+      "id": "m047",
+      "ts": "2026-11-16T09:25:00Z",
+      "author": "Kwame",
+      "thread": "t9",
+      "text": "yep same. only difference: contractors need their line manager named in the justification box or I have to bounce it. steps are in the v2 doc",
+      "links": [
+        {
+          "url": "https://docs.example/dp/access-howto-v2",
+          "title": "Warehouse access how-to (v2)"
+        }
+      ]
+    },
+    {
+      "id": "m048",
+      "ts": "2026-11-16T11:30:00Z",
+      "author": "Ingrid",
+      "thread": "t6",
+      "text": "New rerun runbook is up, link below. It replaces the old 'Rerunning jobs' page, which I've marked obsolete. Covers Clear & rerun, heron rerun with --date, partial reruns, and what to do when downstream jobs need rerunning too.",
+      "links": [
+        {
+          "url": "https://docs.example/runbooks/heron-rerun-2026",
+          "title": "Heron rerun runbook"
+        }
+      ]
+    },
+    {
+      "id": "m049",
+      "ts": "2026-11-16T14:10:00Z",
+      "author": "Tomasz",
+      "thread": null,
+      "text": "random: is there a date for the Heron v3 upgrade yet? want to know if I should bother fixing the deprecation warnings in our dags now or just wait",
+      "links": []
+    },
+    {
+      "id": "m050",
+      "ts": "2026-11-16T14:32:00Z",
+      "author": "Odile",
+      "thread": null,
+      "text": "+1 would like to know as well, half my logs are those warnings",
+      "links": []
+    },
+    {
+      "id": "m051",
+      "ts": "2026-11-17T08:05:00Z",
+      "author": "Leena",
+      "thread": "t10",
+      "text": "🚨 revenue on Exec Weekly is roughly double for yesterday. fct_revenue_daily for event_date 2026-11-16 has duplicate rows — count(*) is 2x count(distinct store_id)",
+      "links": []
+    },
+    {
+      "id": "m052",
+      "ts": "2026-11-17T08:21:00Z",
+      "author": "Tomasz",
+      "thread": "t10",
+      "text": "ok so I bet nightly_core_load ran twice. there are 2 attempts in Heron, the first died at 03:10 on a timeout and it auto-retried. I'll just rerun the 16th clean and that should sort it",
+      "links": []
+    },
+    {
+      "id": "m053",
+      "ts": "2026-11-17T08:40:00Z",
+      "author": "Tomasz",
+      "thread": "t10",
+      "text": "rerun done",
+      "links": []
+    },
+    {
+      "id": "m054",
+      "ts": "2026-11-17T08:47:00Z",
+      "author": "Leena",
+      "thread": "t10",
+      "text": "...still wrong. actually now it's 3x 😬",
+      "links": []
+    },
+    {
+      "id": "m055",
+      "ts": "2026-11-17T08:55:00Z",
+      "author": "Bashir",
+      "thread": "t10",
+      "text": "could we just slap a SELECT DISTINCT in the mart for now so finance stop yelling",
+      "links": []
+    },
+    {
+      "id": "m056",
+      "ts": "2026-11-17T09:02:00Z",
+      "author": "Ingrid",
+      "thread": "t10",
+      "text": "No DISTINCT please. It hides the problem, and the rows aren't exact copies anyway (loaded_at differs) so it wouldn't even work. I've paused the Lumen extract for Exec Weekly so nobody sees more bad numbers.",
+      "links": []
+    },
+    {
+      "id": "m057",
+      "ts": "2026-11-17T09:30:00Z",
+      "author": "Kwame",
+      "thread": "t10",
+      "text": "found it I think. the load step for payments is a plain INSERT. when the payments connector retries (or we rerun) it appends the same batch again. so every extra attempt = another copy. Tomasz's rerun made it worse — not his fault, the job just isn't idempotent",
+      "links": []
+    },
+    {
+      "id": "m058",
+      "ts": "2026-11-17T09:34:00Z",
+      "author": "Tomasz",
+      "thread": "t10",
+      "text": "ohh. so it never 'ran twice' as such, it's that any second attempt appends. fits with the 3x",
+      "links": []
+    },
+    {
+      "id": "m059",
+      "ts": "2026-11-17T09:41:00Z",
+      "author": "Kwame",
+      "thread": "t10",
+      "text": "fix: change the load to a MERGE keyed on payment_id + event_date so replays overwrite instead of append. PR up in about an hour",
+      "links": []
+    },
+    {
+      "id": "m060",
+      "ts": "2026-11-17T09:48:00Z",
+      "author": "Ingrid",
+      "thread": "t10",
+      "text": "And for cleanup: delete event_date = 2026-11-16 from the staging payments table and from the mart, then rerun once after the MERGE is deployed. Not before.",
+      "links": []
+    },
+    {
+      "id": "m061",
+      "ts": "2026-11-17T11:40:00Z",
+      "author": "Kwame",
+      "thread": "t10",
+      "text": "MERGE deployed. reran the 16th: heron rerun nightly_core_load --date 2026-11-16",
+      "links": []
+    },
+    {
+      "id": "m062",
+      "ts": "2026-11-17T11:55:00Z",
+      "author": "Leena",
+      "thread": "t10",
+      "text": "counts match now, 1 row per store. Exec Weekly looks sane again. Ingrid can you unpause",
+      "links": []
+    },
+    {
+      "id": "m063",
+      "ts": "2026-11-17T11:58:00Z",
+      "author": "Ingrid",
+      "thread": "t10",
+      "text": "Unpaused. I'll write it up tomorrow.",
+      "links": []
+    },
+    {
+      "id": "m064",
+      "ts": "2026-11-17T13:15:00Z",
+      "author": "Odile",
+      "thread": "t10",
+      "text": "q from the sidelines — were earlier dates affected too or only the 16th?",
+      "links": []
+    },
+    {
+      "id": "m065",
+      "ts": "2026-11-17T13:31:00Z",
+      "author": "Kwame",
+      "thread": "t10",
+      "text": "checked back to 1 Nov, only the 16th had a retry. before that I can't say for sure but the totals reconcile with finance so I'm not too worried",
+      "links": []
+    },
+    {
+      "id": "m066",
+      "ts": "2026-11-18T10:02:00Z",
+      "author": "Ingrid",
+      "thread": "t10",
+      "text": "Postmortem is here. Summary: non-idempotent INSERT in the payments load + a connector retry gave us duplicate rows. Fixed by MERGE on payment_id + event_date. Action items inside.",
+      "links": [
+        {
+          "url": "https://docs.example/incidents/2026-11-17-revenue-duplicates",
+          "title": "Postmortem: duplicate revenue rows 17 Nov"
+        }
+      ]
+    },
+    {
+      "id": "m067",
+      "ts": "2026-11-18T10:20:00Z",
+      "author": "Bashir",
+      "thread": "t10",
+      "text": "should we add a uniqueness test on fct_revenue_daily so this alerts before finance sees it?",
+      "links": []
+    },
+    {
+      "id": "m068",
+      "ts": "2026-11-18T10:24:00Z",
+      "author": "Ingrid",
+      "thread": "t10",
+      "text": "Yes, it's action item 2. Where it lives is open, take that to a new thread.",
+      "links": []
+    },
+    {
+      "id": "m069",
+      "ts": "2026-11-18T14:05:00Z",
+      "author": "Bashir",
+      "thread": "t11",
+      "text": "where's customer email? need it for the churn outreach list and it's not in dim_customer",
+      "links": []
+    },
+    {
+      "id": "m070",
+      "ts": "2026-11-18T14:11:00Z",
+      "author": "Leena",
+      "thread": "t11",
+      "text": "deliberately not there. PII lives in restricted.dim_customer_pii",
+      "links": []
+    },
+    {
+      "id": "m071",
+      "ts": "2026-11-18T14:25:00Z",
+      "author": "Ingrid",
+      "thread": "t11",
+      "text": "You need the pii_reader role for that, it's separate from analyst_ro. Request it in Gatekeeper the same way, but I approve that one, not Kwame, and I will ask what it's for. Don't copy emails out into sandbox tables.",
+      "links": []
+    },
+    {
+      "id": "m072",
+      "ts": "2026-11-19T09:45:00Z",
+      "author": "Tomasz",
+      "thread": "t12",
+      "text": "re the uniqueness test (postmortem action 2): I'd make it a separate Heron task right after the load, blocking. if it fails nothing downstream runs and on-call gets paged. simple, visible in the run view",
+      "links": []
+    },
+    {
+      "id": "m073",
+      "ts": "2026-11-19T10:03:00Z",
+      "author": "Kwame",
+      "thread": "t12",
+      "text": "disagree, tests belong in the model layer next to the SQL, as schema tests. then they run wherever the model gets built — nightly, backfill, someone's dev run. if it's a Heron task it only protects the one dag",
+      "links": []
+    },
+    {
+      "id": "m074",
+      "ts": "2026-11-19T10:10:00Z",
+      "author": "Tomasz",
+      "thread": "t12",
+      "text": "but model-layer tests only warn by default, and nobody reads the warnings. we have like 40 of them yellow right now",
+      "links": []
+    },
+    {
+      "id": "m075",
+      "ts": "2026-11-19T10:18:00Z",
+      "author": "Kwame",
+      "thread": "t12",
+      "text": "that's a config problem not a reason to put logic in the scheduler. set severity to error on the ones that matter",
+      "links": []
+    },
+    {
+      "id": "m076",
+      "ts": "2026-11-19T10:30:00Z",
+      "author": "Tomasz",
+      "thread": "t12",
+      "text": "and then one flaky test blocks every mart at 3am.. idk",
+      "links": []
+    },
+    {
+      "id": "m077",
+      "ts": "2026-11-19T10:52:00Z",
+      "author": "Ingrid",
+      "thread": "t12",
+      "text": "Both have merit and I'm not deciding it in chat. Put it on the agenda for planning.",
+      "links": []
+    },
+    {
+      "id": "m078",
+      "ts": "2026-11-20T08:50:00Z",
+      "author": "Odile",
+      "thread": "t13",
+      "text": "my loyalty_feed_ingest job is red for yesterday. what's the right way to re-execute a single day? there's a Trigger button but I remember someone saying not to use it?",
+      "links": []
+    },
+    {
+      "id": "m079",
+      "ts": "2026-11-20T08:58:00Z",
+      "author": "Leena",
+      "thread": "t13",
+      "text": "right, not Trigger. Clear & rerun on the failed run, or heron rerun loyalty_feed_ingest --date <the day the data is for>",
+      "links": []
+    },
+    {
+      "id": "m080",
+      "ts": "2026-11-20T09:06:00Z",
+      "author": "Tomasz",
+      "thread": "t13",
+      "text": "runbook below. also read the bit on downstream — if you rerun an ingest the marts built off it don't rebuild by themselves",
+      "links": [
+        {
+          "url": "https://docs.example/runbooks/heron-rerun-2026",
+          "title": "Heron rerun runbook"
+        }
+      ]
+    },
+    {
+      "id": "m081",
+      "ts": "2026-11-20T11:00:00Z",
+      "author": "Ingrid",
+      "thread": "t14",
+      "text": "Q4 on-call rota is here. Week of 23 Nov is Tomasz, then Kwame. Swaps: just edit the sheet and tell the other person.",
+      "links": [
+        {
+          "url": "https://docs.example/dp/oncall-rota-q4",
+          "title": "Data platform on-call rota Q4"
+        }
+      ]
+    },
+    {
+      "id": "m082",
+      "ts": "2026-11-20T11:15:00Z",
+      "author": "Odile",
+      "thread": "t14",
+      "text": "am I supposed to be on it yet?",
+      "links": []
+    },
+    {
+      "id": "m083",
+      "ts": "2026-11-20T11:21:00Z",
+      "author": "Ingrid",
+      "thread": "t14",
+      "text": "Not until January.",
+      "links": []
+    },
+    {
+      "id": "m084",
+      "ts": "2026-11-23T09:10:00Z",
+      "author": "Odile",
+      "thread": "t7",
+      "text": "@Bashir still that typo on Exec Weekly ('Reveune' on the top tile) — can you fix when you have a sec?",
+      "links": []
+    },
+    {
+      "id": "m085",
+      "ts": "2026-11-23T09:22:00Z",
+      "author": "Bashir",
+      "thread": "t7",
+      "text": "not mine anymore! I handed Exec Weekly over to Leena at the start of the month when I moved onto pricing. Leena owns it now, I don't even have edit rights lol",
+      "links": []
+    },
+    {
+      "id": "m086",
+      "ts": "2026-11-23T09:35:00Z",
+      "author": "Leena",
+      "thread": "t7",
+      "text": "yes it's mine, sorry. typo fixed. for anything on Exec Weekly ping me",
+      "links": []
+    },
+    {
+      "id": "m087",
+      "ts": "2026-11-23T09:36:00Z",
+      "author": "Tomasz",
+      "thread": "t7",
+      "text": "my bad, old info",
+      "links": []
+    },
+    {
+      "id": "m088",
+      "ts": "2026-11-23T10:40:00Z",
+      "author": "Bashir",
+      "thread": "t15",
+      "text": "need to backfill store_traffic_hourly for all of October, the sensor vendor resent their files. can I just loop heron rerun over 31 days?",
+      "links": []
+    },
+    {
+      "id": "m089",
+      "ts": "2026-11-23T10:47:00Z",
+      "author": "Tomasz",
+      "thread": "t15",
+      "text": "pls dont, that'll starve the nightly. anything over 7 days is supposed to go through the backfill_queue pool",
+      "links": []
+    },
+    {
+      "id": "m090",
+      "ts": "2026-11-23T11:02:00Z",
+      "author": "Ingrid",
+      "thread": "t15",
+      "text": "Correct. Rule: backfills longer than 7 days need my OK first and run in backfill_queue, which is capped at 2 concurrent tasks so it can't starve the nightly. Oct for store_traffic_hourly is fine, approved.",
+      "links": []
+    },
+    {
+      "id": "m091",
+      "ts": "2026-11-23T11:10:00Z",
+      "author": "Ingrid",
+      "thread": "t15",
+      "text": "Start it after 08:00 UTC tomorrow so it's clear of the nightly and the Lumen refresh.",
+      "links": []
+    },
+    {
+      "id": "m092",
+      "ts": "2026-11-23T11:19:00Z",
+      "author": "Kwame",
+      "thread": "t15",
+      "text": "cmd is: heron backfill store_traffic_hourly --start 2026-10-01 --end 2026-10-31 --pool backfill_queue",
+      "links": []
+    },
+    {
+      "id": "m093",
+      "ts": "2026-11-24T09:15:00Z",
+      "author": "Kwame",
+      "thread": "t8",
+      "text": "late to this thread — raw retention isn't 90 days anymore. we bumped the lifecycle rule to 180 days in september after audit asked for it. so Leena, all of august should still be in raw",
+      "links": []
+    },
+    {
+      "id": "m094",
+      "ts": "2026-11-24T09:24:00Z",
+      "author": "Leena",
+      "thread": "t8",
+      "text": "oh nice, that saves me a vendor request. thanks!",
+      "links": []
+    },
+    {
+      "id": "m095",
+      "ts": "2026-11-24T10:30:00Z",
+      "author": "Bashir",
+      "thread": "t16",
+      "text": "what's the convention for staging table names again? adding one for the pricing feed. stg_pricing_rules?",
+      "links": []
+    },
+    {
+      "id": "m096",
+      "ts": "2026-11-24T10:38:00Z",
+      "author": "Odile",
+      "thread": "t16",
+      "text": "I asked this 2 wks ago :) it's stg_<source>__<entity> with a double underscore, so stg_pricing__rules",
+      "links": []
+    },
+    {
+      "id": "m097",
+      "ts": "2026-11-24T10:39:00Z",
+      "author": "Odile",
+      "thread": "t16",
+      "text": "doc",
+      "links": [
+        {
+          "url": "https://docs.example/dp/naming-conventions",
+          "title": "Naming conventions"
+        }
+      ]
+    },
+    {
+      "id": "m098",
+      "ts": "2026-11-24T15:10:00Z",
+      "author": "Leena",
+      "thread": null,
+      "text": "anyone know why dim_store has 3 rows with a null region? is that expected (new stores not mapped yet?) or a bug",
+      "links": []
+    },
+    {
+      "id": "m099",
+      "ts": "2026-11-24T15:32:00Z",
+      "author": "Bashir",
+      "thread": null,
+      "text": "seeing that too, I've just been filtering them out. would be good to know",
+      "links": []
+    },
+    {
+      "id": "m100",
+      "ts": "2026-11-25T09:00:00Z",
+      "author": "Leena",
+      "thread": "t17",
+      "text": "we've got an intern joining analytics on monday. what do I need to do to get them into the warehouse — is it me or them who requests?",
+      "links": []
+    },
+    {
+      "id": "m101",
+      "ts": "2026-11-25T09:08:00Z",
+      "author": "Kwame",
+      "thread": "t17",
+      "text": "they request it themselves in Gatekeeper once their account exists, role analyst_ro. you can't request on someone else's behalf",
+      "links": []
+    },
+    {
+      "id": "m102",
+      "ts": "2026-11-25T09:14:00Z",
+      "author": "Kwame",
+      "thread": "t17",
+      "text": "send them this",
+      "links": [
+        {
+          "url": "https://docs.example/dp/access-howto-v2",
+          "title": "Warehouse access how-to (v2)"
+        }
+      ]
+    },
+    {
+      "id": "m103",
+      "ts": "2026-11-25T13:20:00Z",
+      "author": "Odile",
+      "thread": "t18",
+      "text": "which table is the source of truth for revenue? I see mart.orders_summary and mart.fct_revenue_daily and they disagree by a few %",
+      "links": []
+    },
+    {
+      "id": "m104",
+      "ts": "2026-11-25T13:27:00Z",
+      "author": "Bashir",
+      "thread": "t18",
+      "text": "fct_revenue_daily. orders_summary is deprecated and going away 18 Dec, I made the same mistake two weeks ago",
+      "links": []
+    },
+    {
+      "id": "m105",
+      "ts": "2026-11-25T13:33:00Z",
+      "author": "Leena",
+      "thread": "t18",
+      "text": "the few % is refunds, orders_summary handles them inconsistently. use net_revenue from fct_revenue_daily",
+      "links": []
+    },
+    {
+      "id": "m106",
+      "ts": "2026-11-26T08:45:00Z",
+      "author": "Leena",
+      "thread": "t19",
+      "text": "embarrassing but: how do I rerun just one failed task instead of the whole job? exec_weekly_extract failed on the last step only",
+      "links": []
+    },
+    {
+      "id": "m107",
+      "ts": "2026-11-26T08:53:00Z",
+      "author": "Tomasz",
+      "thread": "t19",
+      "text": "heron rerun exec_weekly_extract --date 2026-11-25 --from-task publish. --from-task starts at that task and skips everything before it",
+      "links": []
+    },
+    {
+      "id": "m108",
+      "ts": "2026-11-26T08:59:00Z",
+      "author": "Kwame",
+      "thread": "t19",
+      "text": "or in the UI click the failed task → Clear & rerun, same thing. it's in the runbook under 'partial reruns'",
+      "links": [
+        {
+          "url": "https://docs.example/runbooks/heron-rerun-2026",
+          "title": "Heron rerun runbook"
+        }
+      ]
+    },
+    {
+      "id": "m109",
+      "ts": "2026-11-26T14:20:00Z",
+      "author": "Tomasz",
+      "thread": "t12",
+      "text": "did we ever land on where the uniqueness test goes? planning got eaten by the roadmap stuff",
+      "links": []
+    },
+    {
+      "id": "m110",
+      "ts": "2026-11-26T14:31:00Z",
+      "author": "Kwame",
+      "thread": "t12",
+      "text": "no. still think model layer",
+      "links": []
+    },
+    {
+      "id": "m111",
+      "ts": "2026-11-26T14:33:00Z",
+      "author": "Tomasz",
+      "thread": "t12",
+      "text": "and I still think heron 🙂 ok, parking it again",
+      "links": []
+    },
+    {
+      "id": "m112",
+      "ts": "2026-11-27T09:30:00Z",
+      "author": "Ingrid",
+      "thread": "t20",
+      "text": "Reminder: mart.orders_summary is dropped 18 Dec. Lumen shows 4 dashboards still reading from it — owners please move to mart.fct_revenue_daily.",
+      "links": []
+    },
+    {
+      "id": "m113",
+      "ts": "2026-11-27T09:41:00Z",
+      "author": "Bashir",
+      "thread": "t20",
+      "text": "2 of those are mine, on it",
+      "links": []
+    },
+    {
+      "id": "m114",
+      "ts": "2026-11-27T15:45:00Z",
+      "author": "Tomasz",
+      "thread": "t14",
+      "text": "handing on-call to Kwame monday. quiet week, one slow run on wed, nothing paged",
+      "links": []
+    }
+  ]
+}

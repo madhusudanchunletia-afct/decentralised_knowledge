@@ -1,0 +1,306 @@
+{
+  "cards": [
+    {
+      "kind": "answer",
+      "question": "When does fieldwork start?",
+      "answer": "Fieldwork starts on Tuesday 17 March (moved from 10 March because the tablets were held in customs).",
+      "url": null,
+      "sources": [
+        "m015",
+        "m013"
+      ],
+      "people": [
+        "Nadia",
+        "Tomas"
+      ],
+      "as_of": "2026-03-04T10:40:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How big is the sample and how many teams are there?",
+      "answer": "120 EAs and 1,440 households (extended into the eastern wards, up from 100 EAs and 1,200 households), worked by the same 5 teams. The final roster is 20 enumerators and 5 supervisors.",
+      "url": null,
+      "sources": [
+        "m039",
+        "m043",
+        "m071"
+      ],
+      "people": [
+        "Marguerite",
+        "Nadia",
+        "Ife"
+      ],
+      "as_of": "2026-03-13T09:10:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Who approves fuel and vehicle requests, and how do I send one?",
+      "answer": "Tomas approves fuel and vehicle requests (not Lucia, who only processes claims afterwards). Use the request form on the 2nd tab of the vehicle schedule, ideally with 24h notice.",
+      "url": null,
+      "sources": [
+        "m047",
+        "m048",
+        "m111"
+      ],
+      "people": [
+        "Lucia",
+        "Tomas"
+      ],
+      "as_of": "2026-03-19T11:33:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the per diem and when is it paid?",
+      "answer": "45 a day for enumerators and 60 a day for supervisors. It is paid weekly on Fridays against the signed attendance sheet.",
+      "url": null,
+      "sources": [
+        "m020",
+        "m021",
+        "m103"
+      ],
+      "people": [
+        "Lucia",
+        "Kwabena"
+      ],
+      "as_of": "2026-03-18T09:27:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the expense claim template?",
+      "answer": "Claims for anything other than per diem go on the expense claim template. No receipt, no refund.",
+      "url": "https://files.example/exp-41k",
+      "sources": [
+        "m022",
+        "m132"
+      ],
+      "people": [
+        "Lucia"
+      ],
+      "as_of": "2026-03-24T15:00:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Which field tracker should be used?",
+      "answer": "Use Harvest_Field_Tracker_v2.xlsx (all 120 EAs). v1 is frozen and is being deleted; do not enter anything in it.",
+      "url": "https://files.example/trk-9c4",
+      "sources": [
+        "m046",
+        "m070",
+        "m119"
+      ],
+      "people": [
+        "Bram",
+        "Ife"
+      ],
+      "as_of": "2026-03-23T08:56:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the questionnaire PDF?",
+      "answer": "Use HHS_Questionnaire_v4.pdf (module G livestock is cut, numbering shifts after F). v3 is obsolete.",
+      "url": "https://files.example/q-v4-207",
+      "sources": [
+        "m059",
+        "m130"
+      ],
+      "people": [
+        "Bram"
+      ],
+      "as_of": "2026-03-24T11:08:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the team roster?",
+      "answer": "Team_Roster_FINAL.xlsx is the current roster (5 teams, 20 enumerators, 5 supervisors). The earlier draft is out of date.",
+      "url": "https://files.example/roster-58e",
+      "sources": [
+        "m071",
+        "m090"
+      ],
+      "people": [
+        "Ife",
+        "Nadia"
+      ],
+      "as_of": "2026-03-17T10:12:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Which enumerator training deck should be used?",
+      "answer": "Use Enumerator_Training_Deck_v2.pptx, which has the 3-attempts rule, the 18:00 sync and the new module numbering. The first version is outdated.",
+      "url": "https://files.example/deck-8d2",
+      "sources": [
+        "m074",
+        "m117"
+      ],
+      "people": [
+        "Solveig"
+      ],
+      "as_of": "2026-03-20T10:31:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the vehicle schedule?",
+      "answer": "Vehicle_Schedule.xlsx holds the vehicle schedule, including departure times and the fuel request form on its 2nd tab.",
+      "url": "https://files.example/veh-77p",
+      "sources": [
+        "m072",
+        "m080",
+        "m111"
+      ],
+      "people": [
+        "Tomas"
+      ],
+      "as_of": "2026-03-19T11:33:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the consent form template?",
+      "answer": "Consent_Form_EN.docx is the English consent form template for printing.",
+      "url": "https://files.example/consent-6m2",
+      "sources": [
+        "m033"
+      ],
+      "people": [
+        "Solveig"
+      ],
+      "as_of": "2026-03-06T10:10:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "By what time must tablets be synced each day?",
+      "answer": "By 18:00 daily (not 20:00), because the server backup runs at 19:00. If stuck out late, sync from the field over mobile data rather than waiting.",
+      "url": null,
+      "sources": [
+        "m025",
+        "m063",
+        "m064",
+        "m123"
+      ],
+      "people": [
+        "Bram"
+      ],
+      "as_of": "2026-03-23T10:14:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "How many attempts before a household is marked non-response and replaced?",
+      "answer": "3 attempts on different days or times of day, then replace from the reserve list (in each EA's tab on the tracker). A replacement needs the supervisor's ok. A hard refusal can be replaced right away from the reserve list and logged as refused in the tracker.",
+      "url": null,
+      "sources": [
+        "m034",
+        "m036",
+        "m065",
+        "m066",
+        "m092",
+        "m094"
+      ],
+      "people": [
+        "Solveig"
+      ],
+      "as_of": "2026-03-17T12:50:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Are paper questionnaires allowed?",
+      "answer": "Only as an emergency backup. Each team carries 10 paper forms, and anything done on paper is entered on a tablet the same day by the supervisor.",
+      "url": null,
+      "sources": [
+        "m056",
+        "m135",
+        "m137"
+      ],
+      "people": [
+        "Nadia"
+      ],
+      "as_of": "2026-03-26T09:08:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What do I do if a tablet breaks, and where are the spares?",
+      "answer": "Call Bram first and do not try to fix it; he logs it and releases a spare. The 6 spares are in the grey cabinet at Oldbridge depot (the depot guard has the key). The dead tablet goes back to Bram with its SD card, not wiped.",
+      "url": null,
+      "sources": [
+        "m098",
+        "m100",
+        "m101",
+        "m082"
+      ],
+      "people": [
+        "Bram",
+        "Tomas"
+      ],
+      "as_of": "2026-03-18T08:15:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "When is the cleaned dataset due to the funder?",
+      "answer": "14 April, and the date does not move. Callbacks should not be left to the end because cleaning needs a few days.",
+      "url": null,
+      "sources": [
+        "m040",
+        "m126"
+      ],
+      "people": [
+        "Marguerite",
+        "Bram"
+      ],
+      "as_of": "2026-03-24T09:12:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What vehicles do the teams have?",
+      "answer": "5 4x4s from Kestrel Hire, one per team, drivers included. Fuel is covered by the project.",
+      "url": null,
+      "sources": [
+        "m030",
+        "m032"
+      ],
+      "people": [
+        "Tomas"
+      ],
+      "as_of": "2026-03-06T09:36:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Is F12 skipped when the household has no land?",
+      "answer": "Yes, skip F12 if F1 = no.",
+      "url": null,
+      "sources": [
+        "m129",
+        "m130"
+      ],
+      "people": [
+        "Ife",
+        "Bram"
+      ],
+      "as_of": "2026-03-24T11:08:00Z"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "Who signs off the Kestrel invoice, which came in higher than the quote?",
+      "sources": [
+        "m081"
+      ]
+    },
+    {
+      "question": "Are the ID badges printed? Enumerators cannot go door to door without them.",
+      "sources": [
+        "m073"
+      ]
+    },
+    {
+      "question": "Is there phone signal in upper Marrow Vale (EAs 31 to 38), so teams can sync from there?",
+      "sources": [
+        "m088"
+      ]
+    },
+    {
+      "question": "Are the tablets covered by insurance if one is stolen?",
+      "sources": [
+        "m128"
+      ]
+    }
+  ],
+  "dropped": []
+}

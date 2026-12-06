@@ -1,0 +1,339 @@
+{
+ "facts": [
+  {
+   "id": "f1",
+   "kind": "answer",
+   "summary": "Fieldwork starts Tuesday 17 March (moved from 10 March because tablets were stuck in customs)",
+   "must_contain": [
+    "17 march|march 17|17th march|17/03|17 mar",
+    "fieldwork|start"
+   ],
+   "url": null,
+   "sources": [
+    "m015"
+   ]
+  },
+  {
+   "id": "f2",
+   "kind": "answer",
+   "summary": "Enumerator training is 11-13 March at Tessin Community Hall",
+   "must_contain": [
+    "community hall",
+    "11-13|11–13|11 to 13|11th"
+   ],
+   "url": null,
+   "sources": [
+    "m015",
+    "m017",
+    "m029",
+    "m055"
+   ]
+  },
+  {
+   "id": "f3",
+   "kind": "answer",
+   "summary": "Sample is 1,440 households across 120 EAs after the funder approved the extension",
+   "must_contain": [
+    "1,440|1440",
+    "120"
+   ],
+   "url": null,
+   "sources": [
+    "m039"
+   ]
+  },
+  {
+   "id": "f4",
+   "kind": "answer",
+   "summary": "Cleaned dataset is due to the funder on 14 April",
+   "must_contain": [
+    "14 april|april 14|14th april|14/04|14 apr"
+   ],
+   "url": null,
+   "sources": [
+    "m040",
+    "m126"
+   ]
+  },
+  {
+   "id": "f5",
+   "kind": "answer",
+   "summary": "Per diem is 45 a day for enumerators and 60 for supervisors, paid weekly on Fridays against the signed attendance sheet",
+   "must_contain": [
+    "45",
+    "per diem|per-diem|perdiem|allowance"
+   ],
+   "url": null,
+   "sources": [
+    "m020",
+    "m021",
+    "m103"
+   ]
+  },
+  {
+   "id": "f6",
+   "kind": "answer",
+   "summary": "Fuel and vehicle requests are approved by Tomas (Lucia only processes claims afterwards)",
+   "must_contain": [
+    "tomas",
+    "fuel"
+   ],
+   "url": null,
+   "sources": [
+    "m047",
+    "m048",
+    "m084",
+    "m111"
+   ]
+  },
+  {
+   "id": "f7",
+   "kind": "answer",
+   "summary": "Tablets must be synced by 18:00 every day because the server backup runs at 19:00",
+   "must_contain": [
+    "18:00|6pm|6 pm|six pm|18h",
+    "sync"
+   ],
+   "url": null,
+   "sources": [
+    "m063",
+    "m064",
+    "m123"
+   ]
+  },
+  {
+   "id": "f8",
+   "kind": "answer",
+   "summary": "Non-response: 3 attempts on different days/times, then replace from the reserve list with the supervisor's approval",
+   "must_contain": [
+    "3 attempts|three attempts|3 visits|three visits|3 tries|three tries",
+    "reserve list|supervisor"
+   ],
+   "url": null,
+   "sources": [
+    "m065",
+    "m066"
+   ]
+  },
+  {
+   "id": "f9",
+   "kind": "answer",
+   "summary": "Paper forms: each team carries 10 as emergency backup only; anything on paper is entered on a tablet the same day by the supervisor",
+   "must_contain": [
+    "paper",
+    "10 paper|ten paper|10 forms|ten forms|10 backup|ten backup|10 emergency",
+    "emergency|backup"
+   ],
+   "url": null,
+   "sources": [
+    "m056"
+   ]
+  },
+  {
+   "id": "f10",
+   "kind": "answer",
+   "summary": "Broken tablet: call Bram first; he releases one of the 6 spares kept in the grey cabinet at Oldbridge depot; dead tablet goes back to Bram unwiped",
+   "must_contain": [
+    "bram",
+    "spare"
+   ],
+   "url": null,
+   "sources": [
+    "m098",
+    "m100",
+    "m101",
+    "m082"
+   ]
+  },
+  {
+   "id": "f11",
+   "kind": "answer",
+   "summary": "5 vehicles (4x4s, drivers included) are hired from Kestrel Hire, one per team; fuel is paid by the project",
+   "must_contain": [
+    "kestrel",
+    "vehicle|4x4|car"
+   ],
+   "url": null,
+   "sources": [
+    "m030",
+    "m032"
+   ]
+  },
+  {
+   "id": "f12",
+   "kind": "file",
+   "summary": "Current field tracker is Harvest_Field_Tracker_v2.xlsx (v1 is frozen)",
+   "must_contain": [
+    "tracker"
+   ],
+   "url": "https://files.example/trk-9c4",
+   "sources": [
+    "m046",
+    "m070",
+    "m119"
+   ]
+  },
+  {
+   "id": "f13",
+   "kind": "file",
+   "summary": "Current team roster is Team_Roster_FINAL.xlsx",
+   "must_contain": [
+    "roster"
+   ],
+   "url": "https://files.example/roster-58e",
+   "sources": [
+    "m071",
+    "m090"
+   ]
+  },
+  {
+   "id": "f14",
+   "kind": "file",
+   "summary": "Current training deck is Enumerator_Training_Deck_v2.pptx",
+   "must_contain": [
+    "training deck|training_deck|deck"
+   ],
+   "url": "https://files.example/deck-8d2",
+   "sources": [
+    "m074",
+    "m117"
+   ]
+  },
+  {
+   "id": "f15",
+   "kind": "file",
+   "summary": "Current questionnaire is HHS_Questionnaire_v4.pdf (module G livestock removed)",
+   "must_contain": [
+    "questionnaire"
+   ],
+   "url": "https://files.example/q-v4-207",
+   "sources": [
+    "m059",
+    "m130"
+   ]
+  },
+  {
+   "id": "f16",
+   "kind": "file",
+   "summary": "Expense claim template",
+   "must_contain": [
+    "expense",
+    "template|claim"
+   ],
+   "url": "https://files.example/exp-41k",
+   "sources": [
+    "m022",
+    "m132"
+   ]
+  },
+  {
+   "id": "f17",
+   "kind": "file",
+   "summary": "Consent form template (English)",
+   "must_contain": [
+    "consent"
+   ],
+   "url": "https://files.example/consent-6m2",
+   "sources": [
+    "m033"
+   ]
+  },
+  {
+   "id": "f18",
+   "kind": "file",
+   "summary": "Vehicle schedule (also holds the fuel request form on its 2nd tab)",
+   "must_contain": [
+    "vehicle schedule|vehicle_schedule"
+   ],
+   "url": "https://files.example/veh-77p",
+   "sources": [
+    "m072",
+    "m111"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "t1",
+   "summary": "Fieldwork start was first given as 10 March, then moved to 17 March",
+   "stale": [
+    "10 march|march 10|10th march|10/03|10 mar"
+   ],
+   "current": [
+    "17 march|march 17|17th march|17/03|17 mar"
+   ]
+  },
+  {
+   "id": "t2",
+   "summary": "Sample was first 1,200 households / 100 EAs, then raised to 1,440 / 120 EAs",
+   "stale": [
+    "1,200|1200"
+   ],
+   "current": [
+    "1,440|1440"
+   ]
+  },
+  {
+   "id": "t3",
+   "summary": "Fuel requests were first said to be approved by Lucia; Lucia corrected that it is Tomas",
+   "stale": [
+    "lucia",
+    "fuel"
+   ],
+   "current": [
+    "tomas"
+   ]
+  },
+  {
+   "id": "t4",
+   "summary": "Daily sync cut-off was first 20:00, corrected to 18:00",
+   "stale": [
+    "20:00|8pm|8 pm"
+   ],
+   "current": [
+    "18:00|6pm|6 pm|six pm|18h"
+   ]
+  },
+  {
+   "id": "t5",
+   "summary": "Non-response rule was first 2 attempts, corrected to 3 attempts",
+   "stale": [
+    "2 attempts|two attempts|2 visits|two visits"
+   ],
+   "current": [
+    "3 attempts|three attempts|3 visits|three visits|3 tries|three tries"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "id": "g1",
+   "summary": "Nobody answered who signs off the Kestrel hire invoice",
+   "must_contain": [
+    "invoice"
+   ]
+  },
+  {
+   "id": "g2",
+   "summary": "Nobody answered whether the enumerator ID badges have been printed",
+   "must_contain": [
+    "badge"
+   ]
+  },
+  {
+   "id": "g3",
+   "summary": "Nobody answered whether there is phone signal in upper Marrow Vale (EAs 31-38)",
+   "must_contain": [
+    "signal|coverage|reception",
+    "marrow vale|31"
+   ]
+  },
+  {
+   "id": "g4",
+   "summary": "Nobody answered whether the tablets are insured against theft",
+   "must_contain": [
+    "insur"
+   ]
+  }
+ ]
+}

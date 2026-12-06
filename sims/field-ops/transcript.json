@@ -1,0 +1,1269 @@
+{
+ "source": "simulated",
+ "space": "Harvest Survey Ops",
+ "messages": [
+  {
+   "id": "m001",
+   "ts": "2026-03-02T09:05:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "morning all, welcome to the harvest survey ops chat. everything logistics goes here pls, not email",
+   "links": []
+  },
+  {
+   "id": "m002",
+   "ts": "2026-03-02T09:07:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "headline numbers: 1,200 households, 100 EAs across marrow vale, tessin and oldbridge. fieldwork kicks off tues 10 march",
+   "links": []
+  },
+  {
+   "id": "m003",
+   "ts": "2026-03-02T09:12:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "hi all! dev here, covering oldbridge. first survey w greenfold so bear with me",
+   "links": []
+  },
+  {
+   "id": "m004",
+   "ts": "2026-03-02T09:31:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "heads up tablets still stuck in customs. supplier says \"this week\"",
+   "links": []
+  },
+  {
+   "id": "m005",
+   "ts": "2026-03-02T11:48:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "when is training? need to book the hall",
+   "links": []
+  },
+  {
+   "id": "m006",
+   "ts": "2026-03-02T11:55:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "tbc, depends on the tablets. will confirm weds",
+   "links": []
+  },
+  {
+   "id": "m007",
+   "ts": "2026-03-02T12:30:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "going to the bakery, anyone want anything",
+   "links": []
+  },
+  {
+   "id": "m008",
+   "ts": "2026-03-02T12:31:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "cheese roll pls",
+   "links": []
+  },
+  {
+   "id": "m009",
+   "ts": "2026-03-03T09:20:00Z",
+   "author": "Bram",
+   "thread": "t1",
+   "text": "field tracker is up. one tab per district, update your own rows only pls",
+   "links": [
+    {
+     "url": "https://files.example/trk-7a1",
+     "title": "Harvest_Field_Tracker_v1.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m010",
+   "ts": "2026-03-03T09:40:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "also the questionnaire v3 pdf for reference, same as whats going on the tablets",
+   "links": [
+    {
+     "url": "https://files.example/q-v3-110",
+     "title": "HHS_Questionnaire_v3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "m011",
+   "ts": "2026-03-03T10:02:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "q - who approves fuel requests? got 2 supervisors asking already",
+   "links": []
+  },
+  {
+   "id": "m012",
+   "ts": "2026-03-03T10:15:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "lucia i think, she does all the money stuff",
+   "links": []
+  },
+  {
+   "id": "m013",
+   "ts": "2026-03-04T09:10:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "bad news. tablets wont clear customs til monday 9th earliest",
+   "links": []
+  },
+  {
+   "id": "m014",
+   "ts": "2026-03-04T09:18:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "ok. that kills the 10th then. give me an hour",
+   "links": []
+  },
+  {
+   "id": "m015",
+   "ts": "2026-03-04T10:40:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "right. fieldwork start moves to tues 17 march. training is 11-13 march (weds-fri) so we have the tablets in hand for it",
+   "links": []
+  },
+  {
+   "id": "m016",
+   "ts": "2026-03-04T10:42:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "where? tessin again?",
+   "links": []
+  },
+  {
+   "id": "m017",
+   "ts": "2026-03-04T10:44:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "yes tessin community hall, same as last yr. solveig can you book",
+   "links": []
+  },
+  {
+   "id": "m018",
+   "ts": "2026-03-04T10:51:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "draft roster, 5 teams. still missing 3 enumerators for oldbridge",
+   "links": [
+    {
+     "url": "https://files.example/roster-22b",
+     "title": "Team_Roster_draft.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m019",
+   "ts": "2026-03-05T09:15:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "what's the per diem this year? enumerators are asking before they sign",
+   "links": []
+  },
+  {
+   "id": "m020",
+   "ts": "2026-03-05T09:40:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "45 a day for enumerators, 60 for supervisors",
+   "links": []
+  },
+  {
+   "id": "m021",
+   "ts": "2026-03-05T09:41:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "paid weekly on fridays against the signed attendance sheet",
+   "links": []
+  },
+  {
+   "id": "m022",
+   "ts": "2026-03-05T09:45:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "and claims for anything else go on the expense claim template. no receipt no refund 🙂",
+   "links": [
+    {
+     "url": "https://files.example/exp-41k",
+     "title": "Expense_Claim_Template.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m023",
+   "ts": "2026-03-05T10:20:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "sorry where's the tracker again? cant find it in my downloads",
+   "links": []
+  },
+  {
+   "id": "m024",
+   "ts": "2026-03-05T10:26:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "scroll up to tuesday, brams msg. or here",
+   "links": [
+    {
+     "url": "https://files.example/trk-7a1",
+     "title": "Harvest_Field_Tracker_v1.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m025",
+   "ts": "2026-03-05T11:05:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "sync rule: every tablet synced by 20:00 each day, no exceptions. supervisors check before they go home",
+   "links": []
+  },
+  {
+   "id": "m026",
+   "ts": "2026-03-05T11:07:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "thats tight if we're coming back from the far EAs",
+   "links": []
+  },
+  {
+   "id": "m027",
+   "ts": "2026-03-05T13:02:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "lunch? the noodle place reopened",
+   "links": []
+  },
+  {
+   "id": "m028",
+   "ts": "2026-03-05T13:03:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "yes!!",
+   "links": []
+  },
+  {
+   "id": "m029",
+   "ts": "2026-03-05T16:20:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "hall booked for the 11th to 13th. they want a deposit, lucia i'll send you the form",
+   "links": []
+  },
+  {
+   "id": "m030",
+   "ts": "2026-03-06T09:30:00Z",
+   "author": "Tomas",
+   "thread": "t4",
+   "text": "vehicles: 5 confirmed from kestrel hire, all 4x4s. one per team",
+   "links": []
+  },
+  {
+   "id": "m031",
+   "ts": "2026-03-06T09:33:00Z",
+   "author": "Kwabena",
+   "thread": "t4",
+   "text": "drivers included?",
+   "links": []
+  },
+  {
+   "id": "m032",
+   "ts": "2026-03-06T09:36:00Z",
+   "author": "Tomas",
+   "thread": "t4",
+   "text": "yes drivers included. fuel is on us",
+   "links": []
+  },
+  {
+   "id": "m033",
+   "ts": "2026-03-06T10:10:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "consent form template for printing, english version",
+   "links": [
+    {
+     "url": "https://files.example/consent-6m2",
+     "title": "Consent_Form_EN.docx"
+    }
+   ]
+  },
+  {
+   "id": "m034",
+   "ts": "2026-03-06T10:12:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "reminder on non-response: 2 attempts at a household, then mark it non-response and replace",
+   "links": []
+  },
+  {
+   "id": "m035",
+   "ts": "2026-03-06T10:15:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "replace from where",
+   "links": []
+  },
+  {
+   "id": "m036",
+   "ts": "2026-03-06T10:21:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "reserve list, its in each EA's tab on the tracker",
+   "links": []
+  },
+  {
+   "id": "m037",
+   "ts": "2026-03-06T15:45:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "anyone watching the match tonight",
+   "links": []
+  },
+  {
+   "id": "m038",
+   "ts": "2026-03-09T09:02:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "tablets cleared!! collecting at 11 🎉",
+   "links": []
+  },
+  {
+   "id": "m039",
+   "ts": "2026-03-09T09:20:00Z",
+   "author": "Marguerite",
+   "thread": null,
+   "text": "Update from the funder call on Friday: they approved the extension into the eastern wards. The sample is now 120 EAs, so 1,440 households, not 1,200.",
+   "links": []
+  },
+  {
+   "id": "m040",
+   "ts": "2026-03-09T09:21:00Z",
+   "author": "Marguerite",
+   "thread": null,
+   "text": "The cleaned dataset is due to them on 14 April. That date does not move.",
+   "links": []
+  },
+  {
+   "id": "m041",
+   "ts": "2026-03-09T09:25:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "20 more EAs. ok. will redo the tracker",
+   "links": []
+  },
+  {
+   "id": "m042",
+   "ts": "2026-03-09T09:26:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "same number of teams??",
+   "links": []
+  },
+  {
+   "id": "m043",
+   "ts": "2026-03-09T09:31:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "same 5 teams, fieldwork just runs a few days longer. will work out the schedule",
+   "links": []
+  },
+  {
+   "id": "m044",
+   "ts": "2026-03-09T09:50:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "training deck draft. comments by tmrw eod pls",
+   "links": [
+    {
+     "url": "https://files.example/deck-3f0",
+     "title": "Enumerator_Training_Deck.pptx"
+    }
+   ]
+  },
+  {
+   "id": "m045",
+   "ts": "2026-03-09T14:15:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "got my 3 enumerators btw! oldbridge is complete",
+   "links": []
+  },
+  {
+   "id": "m046",
+   "ts": "2026-03-10T09:12:00Z",
+   "author": "Bram",
+   "thread": "t1",
+   "text": "new tracker with all 120 EAs. old one is frozen, do NOT enter anything in v1",
+   "links": [
+    {
+     "url": "https://files.example/trk-9c4",
+     "title": "Harvest_Field_Tracker_v2.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m047",
+   "ts": "2026-03-10T09:40:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "just saw this from last week - fuel requests are NOT me. fuel and vehicle requests go to tomas for approval. i only process the claims afterwards",
+   "links": []
+  },
+  {
+   "id": "m048",
+   "ts": "2026-03-10T09:42:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "correct, send them to me. 24h notice ideally",
+   "links": []
+  },
+  {
+   "id": "m049",
+   "ts": "2026-03-10T10:30:00Z",
+   "author": "Ife",
+   "thread": "t2",
+   "text": "can we print paper questionnaires as backup? last yr 2 tablets died in the field and we lost a whole day",
+   "links": []
+  },
+  {
+   "id": "m050",
+   "ts": "2026-03-10T10:34:00Z",
+   "author": "Bram",
+   "thread": "t2",
+   "text": "no paper pls. double entry = errors, and im the one cleaning it",
+   "links": []
+  },
+  {
+   "id": "m051",
+   "ts": "2026-03-10T10:36:00Z",
+   "author": "Ife",
+   "thread": "t2",
+   "text": "easy to say from the office bram",
+   "links": []
+  },
+  {
+   "id": "m052",
+   "ts": "2026-03-10T10:38:00Z",
+   "author": "Bram",
+   "thread": "t2",
+   "text": "we have spares this time",
+   "links": []
+  },
+  {
+   "id": "m053",
+   "ts": "2026-03-10T10:41:00Z",
+   "author": "Kwabena",
+   "thread": "t2",
+   "text": "im with ife tbh. spares are no use 2 hrs up a dirt road",
+   "links": []
+  },
+  {
+   "id": "m054",
+   "ts": "2026-03-10T10:55:00Z",
+   "author": "Nadia",
+   "thread": "t2",
+   "text": "let me think abt it. will decide tomorrow",
+   "links": []
+  },
+  {
+   "id": "m055",
+   "ts": "2026-03-11T08:15:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "doors open 8.30, tessin community hall, side entrance. bring your own mug ☕",
+   "links": []
+  },
+  {
+   "id": "m056",
+   "ts": "2026-03-11T09:05:00Z",
+   "author": "Nadia",
+   "thread": "t2",
+   "text": "decision on paper: each team carries 10 paper forms, emergency backup ONLY. anything done on paper gets entered on a tablet the same day by the supervisor",
+   "links": []
+  },
+  {
+   "id": "m057",
+   "ts": "2026-03-11T09:07:00Z",
+   "author": "Bram",
+   "thread": "t2",
+   "text": "fine. 10 i can live with",
+   "links": []
+  },
+  {
+   "id": "m058",
+   "ts": "2026-03-11T09:08:00Z",
+   "author": "Ife",
+   "thread": "t2",
+   "text": "works for me, thx nadia",
+   "links": []
+  },
+  {
+   "id": "m059",
+   "ts": "2026-03-11T11:20:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "questionnaire changed overnight - module G (livestock) is cut, numbering shifts after F. v4 here, bin v3",
+   "links": [
+    {
+     "url": "https://files.example/q-v4-207",
+     "title": "HHS_Questionnaire_v4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "m060",
+   "ts": "2026-03-12T08:50:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "happy birthday lucia!! 🎂 cake at the 10.30 break",
+   "links": []
+  },
+  {
+   "id": "m061",
+   "ts": "2026-03-12T08:51:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "hbd lucia 🎉",
+   "links": []
+  },
+  {
+   "id": "m062",
+   "ts": "2026-03-12T08:52:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "aw thanks all",
+   "links": []
+  },
+  {
+   "id": "m063",
+   "ts": "2026-03-12T09:40:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "correction on sync time. the server backup runs at 19:00 so everything has to be in before that. sync by 18:00 daily, not 20:00. sorry",
+   "links": []
+  },
+  {
+   "id": "m064",
+   "ts": "2026-03-12T09:45:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "if youre stuck out late, sync from the field over mobile data. dont wait til youre back",
+   "links": []
+  },
+  {
+   "id": "m065",
+   "ts": "2026-03-12T10:05:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "also correcting myself from last week: protocol says 3 attempts, not 2. three visits on different days or times of day, THEN replace from the reserve list",
+   "links": []
+  },
+  {
+   "id": "m066",
+   "ts": "2026-03-12T10:06:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "and a replacement needs the supervisor's ok, enumerators cant swap on their own",
+   "links": []
+  },
+  {
+   "id": "m067",
+   "ts": "2026-03-12T10:08:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "noted. is that in the deck?",
+   "links": []
+  },
+  {
+   "id": "m068",
+   "ts": "2026-03-12T10:09:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "will be in v2, updating tonight",
+   "links": []
+  },
+  {
+   "id": "m069",
+   "ts": "2026-03-12T11:40:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "where's the latest tracker? the one i have only shows 100 EAs",
+   "links": []
+  },
+  {
+   "id": "m070",
+   "ts": "2026-03-12T11:44:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "you've got v1. use this one",
+   "links": [
+    {
+     "url": "https://files.example/trk-9c4",
+     "title": "Harvest_Field_Tracker_v2.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m071",
+   "ts": "2026-03-13T09:10:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "final roster - 5 teams, 20 enumerators, 5 supervisors. the draft is out of date pls delete it",
+   "links": [
+    {
+     "url": "https://files.example/roster-58e",
+     "title": "Team_Roster_FINAL.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m072",
+   "ts": "2026-03-13T09:30:00Z",
+   "author": "Tomas",
+   "thread": "t4",
+   "text": "vehicle schedule for wk 1. handover from kestrel is mon 16 march 07:30 at oldbridge depot, drivers meet us there",
+   "links": [
+    {
+     "url": "https://files.example/veh-77p",
+     "title": "Vehicle_Schedule.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m073",
+   "ts": "2026-03-13T09:50:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "are the ID badges printed? enumerators cant go door to door without them",
+   "links": []
+  },
+  {
+   "id": "m074",
+   "ts": "2026-03-13T10:15:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "training deck v2, has the 3 attempts rule + 18:00 sync + new module numbering. use this one for any refresher",
+   "links": [
+    {
+     "url": "https://files.example/deck-8d2",
+     "title": "Enumerator_Training_Deck_v2.pptx"
+    }
+   ]
+  },
+  {
+   "id": "m075",
+   "ts": "2026-03-13T15:30:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "good training everyone. rest up, monday is kit day, tuesday we go",
+   "links": []
+  },
+  {
+   "id": "m076",
+   "ts": "2026-03-16T07:25:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "at the depot. 4 of 5 vehicles here",
+   "links": []
+  },
+  {
+   "id": "m077",
+   "ts": "2026-03-16T08:30:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "what time is pickup tomorrow for the teams?",
+   "links": []
+  },
+  {
+   "id": "m078",
+   "ts": "2026-03-16T08:36:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "lunch was 12.30 at the hall? but trainings finished",
+   "links": []
+  },
+  {
+   "id": "m079",
+   "ts": "2026-03-16T08:38:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "no i mean vehicles leaving the depot tmrw",
+   "links": []
+  },
+  {
+   "id": "m080",
+   "ts": "2026-03-16T08:45:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "06:30 from the depot, all teams. its in the vehicle schedule",
+   "links": []
+  },
+  {
+   "id": "m081",
+   "ts": "2026-03-16T10:10:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "who is signing off the kestrel invoice? its come in higher than the quote and i need a name",
+   "links": []
+  },
+  {
+   "id": "m082",
+   "ts": "2026-03-16T10:40:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "all 25 tablets loaded w v4 and tested. 6 spares are at oldbridge depot in the grey cabinet",
+   "links": []
+  },
+  {
+   "id": "m083",
+   "ts": "2026-03-16T11:15:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "remind me whos approving fuel, need to top up 2 cars before tmrw",
+   "links": []
+  },
+  {
+   "id": "m084",
+   "ts": "2026-03-16T11:19:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "tomas! not lucia (learned that the hard way)",
+   "links": []
+  },
+  {
+   "id": "m085",
+   "ts": "2026-03-16T14:00:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "we start tomorrow, all teams. ping here when youre in your first EA",
+   "links": []
+  },
+  {
+   "id": "m086",
+   "ts": "2026-03-17T07:10:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "team 1 and 2 rolling",
+   "links": []
+  },
+  {
+   "id": "m087",
+   "ts": "2026-03-17T07:40:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "tessin team 3 in EA 41",
+   "links": []
+  },
+  {
+   "id": "m088",
+   "ts": "2026-03-17T09:30:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "anyone know if theres phone signal in upper marrow vale? EAs 31 to 38. need to know if we can sync from up there",
+   "links": []
+  },
+  {
+   "id": "m089",
+   "ts": "2026-03-17T10:05:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "where is the roster? supervisor wants to check whos on team 5",
+   "links": []
+  },
+  {
+   "id": "m090",
+   "ts": "2026-03-17T10:12:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "ifes msg from friday",
+   "links": [
+    {
+     "url": "https://files.example/roster-58e",
+     "title": "Team_Roster_FINAL.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m091",
+   "ts": "2026-03-17T12:40:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "first refusals in EA 41. supervisor asking if she can replace straight away",
+   "links": []
+  },
+  {
+   "id": "m092",
+   "ts": "2026-03-17T12:46:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "not-at-home = 3 attempts first. only a hard refusal can be replaced right away, from the reserve list",
+   "links": []
+  },
+  {
+   "id": "m093",
+   "ts": "2026-03-17T12:48:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "its hard, man said dont come back",
+   "links": []
+  },
+  {
+   "id": "m094",
+   "ts": "2026-03-17T12:50:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "then yes replace, and log it as refused in the tracker",
+   "links": []
+  },
+  {
+   "id": "m095",
+   "ts": "2026-03-17T18:20:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "23/25. team 2 where are you",
+   "links": []
+  },
+  {
+   "id": "m096",
+   "ts": "2026-03-17T18:24:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "flat tyre. syncing from the road now",
+   "links": []
+  },
+  {
+   "id": "m097",
+   "ts": "2026-03-18T08:05:00Z",
+   "author": "Dev",
+   "thread": "t5",
+   "text": "tablet 17 wont turn on at all. what do i do",
+   "links": []
+  },
+  {
+   "id": "m098",
+   "ts": "2026-03-18T08:09:00Z",
+   "author": "Bram",
+   "thread": "t5",
+   "text": "call me first, dont let anyone try to fix it. i log it and release a spare",
+   "links": []
+  },
+  {
+   "id": "m099",
+   "ts": "2026-03-18T08:11:00Z",
+   "author": "Dev",
+   "thread": "t5",
+   "text": "ok calling. where are the spares physically",
+   "links": []
+  },
+  {
+   "id": "m100",
+   "ts": "2026-03-18T08:14:00Z",
+   "author": "Tomas",
+   "thread": "t5",
+   "text": "oldbridge depot, grey cabinet. 6 of them. depot guard has the key",
+   "links": []
+  },
+  {
+   "id": "m101",
+   "ts": "2026-03-18T08:15:00Z",
+   "author": "Bram",
+   "thread": "t5",
+   "text": "and the dead one comes back to me with its SD card. do not wipe it",
+   "links": []
+  },
+  {
+   "id": "m102",
+   "ts": "2026-03-18T09:20:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "also how much is per diem again? one of my new enumerators says she was told 50",
+   "links": []
+  },
+  {
+   "id": "m103",
+   "ts": "2026-03-18T09:27:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "45 for enumerators. 60 is supervisors. nobody gets 50 lol",
+   "links": []
+  },
+  {
+   "id": "m104",
+   "ts": "2026-03-19T09:00:00Z",
+   "author": "Kwabena",
+   "thread": "t3",
+   "text": "proposal: we work saturdays in marrow vale. farmers are out in the fields all week, we're getting 40% not-at-home",
+   "links": []
+  },
+  {
+   "id": "m105",
+   "ts": "2026-03-19T09:05:00Z",
+   "author": "Solveig",
+   "thread": "t3",
+   "text": "enumerators were contracted mon-fri. you cant just add a day",
+   "links": []
+  },
+  {
+   "id": "m106",
+   "ts": "2026-03-19T09:07:00Z",
+   "author": "Lucia",
+   "thread": "t3",
+   "text": "and theres no budget line for saturday per diems or vehicle days",
+   "links": []
+  },
+  {
+   "id": "m107",
+   "ts": "2026-03-19T09:10:00Z",
+   "author": "Kwabena",
+   "thread": "t3",
+   "text": "then we wont hit the numbers. simple as that",
+   "links": []
+  },
+  {
+   "id": "m108",
+   "ts": "2026-03-19T09:14:00Z",
+   "author": "Ife",
+   "thread": "t3",
+   "text": "tessin is fine on weekdays fwiw",
+   "links": []
+  },
+  {
+   "id": "m109",
+   "ts": "2026-03-19T09:20:00Z",
+   "author": "Nadia",
+   "thread": "t3",
+   "text": "i hear both sides. will raise with marguerite",
+   "links": []
+  },
+  {
+   "id": "m110",
+   "ts": "2026-03-19T11:30:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "who do i send a fuel request to? first one for tessin",
+   "links": []
+  },
+  {
+   "id": "m111",
+   "ts": "2026-03-19T11:33:00Z",
+   "author": "Tomas",
+   "thread": null,
+   "text": "me 🙋 request form is the 2nd tab of the vehicle schedule",
+   "links": []
+  },
+  {
+   "id": "m112",
+   "ts": "2026-03-20T09:10:00Z",
+   "author": "Kwabena",
+   "thread": "t3",
+   "text": "any word on saturdays? need to tell teams today",
+   "links": []
+  },
+  {
+   "id": "m113",
+   "ts": "2026-03-20T09:40:00Z",
+   "author": "Solveig",
+   "thread": "t3",
+   "text": "my view hasnt changed",
+   "links": []
+  },
+  {
+   "id": "m114",
+   "ts": "2026-03-20T09:42:00Z",
+   "author": "Kwabena",
+   "thread": "t3",
+   "text": "nor mine",
+   "links": []
+  },
+  {
+   "id": "m115",
+   "ts": "2026-03-20T10:20:00Z",
+   "author": "Marguerite",
+   "thread": null,
+   "text": "Can someone send me the training deck? The funder wants to see how consent was covered.",
+   "links": []
+  },
+  {
+   "id": "m116",
+   "ts": "2026-03-20T10:26:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "here you go",
+   "links": [
+    {
+     "url": "https://files.example/deck-3f0",
+     "title": "Enumerator_Training_Deck.pptx"
+    }
+   ]
+  },
+  {
+   "id": "m117",
+   "ts": "2026-03-20T10:31:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "thats the old one dev. marguerite pls use v2",
+   "links": [
+    {
+     "url": "https://files.example/deck-8d2",
+     "title": "Enumerator_Training_Deck_v2.pptx"
+    }
+   ]
+  },
+  {
+   "id": "m118",
+   "ts": "2026-03-23T08:50:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "morning. which tracker are we on? my supervisor has two bookmarked",
+   "links": []
+  },
+  {
+   "id": "m119",
+   "ts": "2026-03-23T08:56:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "v2. only v2. deleting v1 today so nobody can use it",
+   "links": [
+    {
+     "url": "https://files.example/trk-9c4",
+     "title": "Harvest_Field_Tracker_v2.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m120",
+   "ts": "2026-03-23T09:30:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "wk 1 numbers: 388 done of 1,440. need to pick up in marrow vale",
+   "links": []
+  },
+  {
+   "id": "m121",
+   "ts": "2026-03-23T09:34:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "see my saturday msg",
+   "links": []
+  },
+  {
+   "id": "m122",
+   "ts": "2026-03-23T10:10:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "what time do tablets have to be synced by? two of my supervisors are saying 8",
+   "links": []
+  },
+  {
+   "id": "m123",
+   "ts": "2026-03-23T10:14:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "NO. 18:00. six pm. backup runs at 19:00 and anything after that misses the nightly check",
+   "links": []
+  },
+  {
+   "id": "m124",
+   "ts": "2026-03-23T10:15:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "ok ok will repeat it",
+   "links": []
+  },
+  {
+   "id": "m125",
+   "ts": "2026-03-24T09:05:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "when does the data need to be final? trying to plan callbacks",
+   "links": []
+  },
+  {
+   "id": "m126",
+   "ts": "2026-03-24T09:12:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "cleaned dataset goes to the funder 14 april. i need a few days to clean so dont leave callbacks to the end",
+   "links": []
+  },
+  {
+   "id": "m127",
+   "ts": "2026-03-24T09:13:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "got it",
+   "links": []
+  },
+  {
+   "id": "m128",
+   "ts": "2026-03-24T10:30:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "are the tablets covered by insurance if one gets stolen? asking before it happens",
+   "links": []
+  },
+  {
+   "id": "m129",
+   "ts": "2026-03-24T11:00:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "is F12 skipped if they have no land? enumerators confused. and where's the questionnaire pdf",
+   "links": []
+  },
+  {
+   "id": "m130",
+   "ts": "2026-03-24T11:08:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "yes skip F12 if F1 = no. pdf is here",
+   "links": [
+    {
+     "url": "https://files.example/q-v4-207",
+     "title": "HHS_Questionnaire_v4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "m131",
+   "ts": "2026-03-24T11:09:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "thx",
+   "links": []
+  },
+  {
+   "id": "m132",
+   "ts": "2026-03-24T15:00:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "expense claims for wk 1 due friday. same template as before",
+   "links": [
+    {
+     "url": "https://files.example/exp-41k",
+     "title": "Expense_Claim_Template.xlsx"
+    }
+   ]
+  },
+  {
+   "id": "m133",
+   "ts": "2026-03-25T14:30:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "640 done. tessin ahead, marrow vale behind",
+   "links": []
+  },
+  {
+   "id": "m134",
+   "ts": "2026-03-25T14:33:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "shocking news",
+   "links": []
+  },
+  {
+   "id": "m135",
+   "ts": "2026-03-26T09:00:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "reminder paper forms are emergency only. saw 6 used in oldbridge yday?",
+   "links": []
+  },
+  {
+   "id": "m136",
+   "ts": "2026-03-26T09:06:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "tablet 9 battery died mid interview. all 6 entered that evening by the supervisor",
+   "links": []
+  },
+  {
+   "id": "m137",
+   "ts": "2026-03-26T09:08:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "ok thats what theyre for 👍",
+   "links": []
+  },
+  {
+   "id": "m138",
+   "ts": "2026-03-26T10:30:00Z",
+   "author": "Solveig",
+   "thread": null,
+   "text": "refresher session friday 4pm online for anyone who wants it. skip patterns mostly",
+   "links": []
+  },
+  {
+   "id": "m139",
+   "ts": "2026-03-26T12:10:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "bakery run. orders?",
+   "links": []
+  },
+  {
+   "id": "m140",
+   "ts": "2026-03-26T12:11:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "cheese roll. always",
+   "links": []
+  },
+  {
+   "id": "m141",
+   "ts": "2026-03-26T12:12:00Z",
+   "author": "Dev",
+   "thread": null,
+   "text": "2 pls",
+   "links": []
+  },
+  {
+   "id": "m142",
+   "ts": "2026-03-27T09:20:00Z",
+   "author": "Bram",
+   "thread": null,
+   "text": "801 of 1,440 at end of day yday",
+   "links": []
+  },
+  {
+   "id": "m143",
+   "ts": "2026-03-27T09:25:00Z",
+   "author": "Nadia",
+   "thread": null,
+   "text": "good. one more week. thx all",
+   "links": []
+  },
+  {
+   "id": "m144",
+   "ts": "2026-03-27T09:40:00Z",
+   "author": "Kwabena",
+   "thread": null,
+   "text": "so nothing on saturdays then",
+   "links": []
+  },
+  {
+   "id": "m145",
+   "ts": "2026-03-27T15:00:00Z",
+   "author": "Lucia",
+   "thread": null,
+   "text": "per diems going out at 3. have a good weekend",
+   "links": []
+  },
+  {
+   "id": "m146",
+   "ts": "2026-03-27T15:05:00Z",
+   "author": "Ife",
+   "thread": null,
+   "text": "thx lucia 🙏",
+   "links": []
+  }
+ ]
+}

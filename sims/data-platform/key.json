@@ -1,0 +1,314 @@
+{
+  "facts": [
+    {
+      "id": "f1",
+      "kind": "answer",
+      "summary": "To get warehouse (Larder) access, request the analyst_ro role yourself in the Gatekeeper portal; Kwame approves, usually same day",
+      "must_contain": [
+        "analyst_ro",
+        "gatekeeper"
+      ],
+      "url": null,
+      "sources": [
+        "m004",
+        "m046",
+        "m047",
+        "m101"
+      ]
+    },
+    {
+      "id": "f2",
+      "kind": "file",
+      "summary": "Current warehouse access how-to doc is the v2 page (old access-howto is archived)",
+      "must_contain": [
+        "access how-to|access-howto|access howto|access doc"
+      ],
+      "url": "https://docs.example/dp/access-howto-v2",
+      "sources": [
+        "m044",
+        "m102"
+      ]
+    },
+    {
+      "id": "f3",
+      "kind": "answer",
+      "summary": "To rerun a failed job use Clear & rerun on the failed run in the Heron UI, or heron rerun <job> --date <logical date>; do not use Trigger",
+      "must_contain": [
+        "heron rerun|clear & rerun|clear and rerun",
+        "--date|logical date"
+      ],
+      "url": null,
+      "sources": [
+        "m032",
+        "m033",
+        "m034",
+        "m079"
+      ]
+    },
+    {
+      "id": "f4",
+      "kind": "file",
+      "summary": "Current rerun runbook is the Heron rerun runbook (replaces the old 'Rerunning jobs' page)",
+      "must_contain": [
+        "runbook",
+        "rerun"
+      ],
+      "url": "https://docs.example/runbooks/heron-rerun-2026",
+      "sources": [
+        "m048",
+        "m080",
+        "m108"
+      ]
+    },
+    {
+      "id": "f5",
+      "kind": "answer",
+      "summary": "Use mart.fct_revenue_daily for revenue; mart.orders_summary is deprecated and dropped on 18 Dec",
+      "must_contain": [
+        "fct_revenue_daily"
+      ],
+      "url": null,
+      "sources": [
+        "m021",
+        "m104",
+        "m105"
+      ]
+    },
+    {
+      "id": "f6",
+      "kind": "answer",
+      "summary": "nightly_core_load starts at 02:30 UTC",
+      "must_contain": [
+        "02:30|2:30",
+        "nightly_core_load|nightly"
+      ],
+      "url": null,
+      "sources": [
+        "m010",
+        "m012"
+      ]
+    },
+    {
+      "id": "f7",
+      "kind": "answer",
+      "summary": "Leena owns the Exec Weekly dashboard (handed over from Bashir)",
+      "must_contain": [
+        "leena",
+        "exec weekly"
+      ],
+      "url": null,
+      "sources": [
+        "m085",
+        "m086"
+      ]
+    },
+    {
+      "id": "f8",
+      "kind": "answer",
+      "summary": "Staging tables are named stg_<source>__<entity> with a double underscore; marts are fct_/dim_ prefixed, snake_case",
+      "must_contain": [
+        "stg_",
+        "double underscore|__"
+      ],
+      "url": null,
+      "sources": [
+        "m026",
+        "m027",
+        "m096"
+      ]
+    },
+    {
+      "id": "f9",
+      "kind": "file",
+      "summary": "Naming conventions doc",
+      "must_contain": [
+        "naming convention"
+      ],
+      "url": "https://docs.example/dp/naming-conventions",
+      "sources": [
+        "m028",
+        "m097"
+      ]
+    },
+    {
+      "id": "f10",
+      "kind": "answer",
+      "summary": "Duplicate revenue rows were caused by a non-idempotent INSERT in the payments load plus a retry; fixed by a MERGE keyed on payment_id + event_date (rerunning and DISTINCT were wrong fixes)",
+      "must_contain": [
+        "merge",
+        "payment_id"
+      ],
+      "url": null,
+      "sources": [
+        "m057",
+        "m059",
+        "m062"
+      ]
+    },
+    {
+      "id": "f11",
+      "kind": "file",
+      "summary": "Postmortem for the 17 Nov duplicate revenue rows incident",
+      "must_contain": [
+        "postmortem|post-mortem",
+        "duplicate"
+      ],
+      "url": "https://docs.example/incidents/2026-11-17-revenue-duplicates",
+      "sources": [
+        "m066"
+      ]
+    },
+    {
+      "id": "f12",
+      "kind": "answer",
+      "summary": "Lumen extracts refresh at 06:00 UTC daily, so dashboards are complete up to yesterday",
+      "must_contain": [
+        "06:00|6:00|6am",
+        "lumen"
+      ],
+      "url": null,
+      "sources": [
+        "m009"
+      ]
+    },
+    {
+      "id": "f13",
+      "kind": "answer",
+      "summary": "Backfills longer than 7 days need Ingrid's approval and must run in the backfill_queue pool",
+      "must_contain": [
+        "backfill_queue",
+        "7 days|seven days|a week"
+      ],
+      "url": null,
+      "sources": [
+        "m089",
+        "m090"
+      ]
+    },
+    {
+      "id": "f14",
+      "kind": "answer",
+      "summary": "Customer email/PII is in restricted.dim_customer_pii and needs the pii_reader role, requested in Gatekeeper and approved by Ingrid",
+      "must_contain": [
+        "pii_reader",
+        "dim_customer_pii|restricted"
+      ],
+      "url": null,
+      "sources": [
+        "m070",
+        "m071"
+      ]
+    },
+    {
+      "id": "f15",
+      "kind": "file",
+      "summary": "Q4 on-call rota sheet",
+      "must_contain": [
+        "rota",
+        "on-call|oncall|on call"
+      ],
+      "url": "https://docs.example/dp/oncall-rota-q4",
+      "sources": [
+        "m081"
+      ]
+    },
+    {
+      "id": "f16",
+      "kind": "answer",
+      "summary": "The raw schema is retained for 180 days",
+      "must_contain": [
+        "180",
+        "raw"
+      ],
+      "url": null,
+      "sources": [
+        "m093"
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "t1",
+      "summary": "Revenue table was first given as mart.orders_summary, which is deprecated; use mart.fct_revenue_daily",
+      "stale": [
+        "orders_summary"
+      ],
+      "current": [
+        "fct_revenue_daily"
+      ]
+    },
+    {
+      "id": "t2",
+      "summary": "nightly_core_load start was first stated as 01:00 UTC, corrected to 02:30 UTC",
+      "stale": [
+        "01:00|1:00 utc|1am"
+      ],
+      "current": [
+        "02:30|2:30"
+      ]
+    },
+    {
+      "id": "t3",
+      "summary": "Exec Weekly owner was first said to be Bashir; he handed it over and Leena owns it",
+      "stale": [
+        "bashir",
+        "exec weekly"
+      ],
+      "current": [
+        "leena"
+      ]
+    },
+    {
+      "id": "t4",
+      "summary": "Raw retention was first stated as 90 days, corrected to 180 days",
+      "stale": [
+        "90 days|90-day|90d"
+      ],
+      "current": [
+        "180"
+      ]
+    },
+    {
+      "id": "t5",
+      "summary": "Access was first said to be via an infra ticket (old doc); it is actually a Gatekeeper request for analyst_ro",
+      "stale": [
+        "ticket",
+        "access"
+      ],
+      "current": [
+        "gatekeeper"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "summary": "Nobody answered whether the sandbox schema is auto-purged",
+      "must_contain": [
+        "sandbox",
+        "purge|purged|purging|clean"
+      ]
+    },
+    {
+      "id": "g2",
+      "summary": "Nobody answered who approves raising the Larder compute quota",
+      "must_contain": [
+        "quota"
+      ]
+    },
+    {
+      "id": "g3",
+      "summary": "Nobody answered whether there is a date for the Heron v3 upgrade",
+      "must_contain": [
+        "v3"
+      ]
+    },
+    {
+      "id": "g4",
+      "summary": "Nobody explained why dim_store has 3 rows with a null region",
+      "must_contain": [
+        "dim_store"
+      ]
+    }
+  ]
+}

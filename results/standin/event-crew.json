@@ -1,0 +1,305 @@
+{
+  "cards": [
+    {
+      "kind": "answer",
+      "question": "Where and when is the summit?",
+      "answer": "Tannery Hall on Millrace Lane, Saturday 14 and Sunday 15 November.",
+      "url": null,
+      "sources": [
+        "m001",
+        "m003"
+      ],
+      "people": [
+        "Marta",
+        "Tobias"
+      ],
+      "as_of": "2026-10-19T08:57:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the total summit budget?",
+      "answer": "£9,500 all in. It stayed the same after the budget was reshuffled.",
+      "url": null,
+      "sources": [
+        "m014",
+        "m088"
+      ],
+      "people": [
+        "Dev"
+      ],
+      "as_of": "2026-10-27T09:52:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the catering budget?",
+      "answer": "£2,400 (cut from the original £3,000 after the grant came in smaller).",
+      "url": null,
+      "sources": [
+        "m015",
+        "m084",
+        "m119"
+      ],
+      "people": [
+        "Dev",
+        "Yusuf"
+      ],
+      "as_of": "2026-10-30T13:36:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the latest budget sheet?",
+      "answer": "Summit budget FINAL.xlsx is the current budget sheet; the earlier draft link is superseded.",
+      "url": "https://share.example/s/budget-x5t2",
+      "sources": [
+        "m086"
+      ],
+      "people": [
+        "Dev"
+      ],
+      "as_of": "2026-10-27T09:45:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the latest schedule?",
+      "answer": "Summit schedule v3.xlsx is the current schedule, with the room change and new times. v1 and v2 are out of date.",
+      "url": "https://share.example/s/sched-q9m4",
+      "sources": [
+        "m127"
+      ],
+      "people": [
+        "Ines"
+      ],
+      "as_of": "2026-11-02T10:38:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What time do doors open and when is the keynote?",
+      "answer": "Doors and registration open at 8:30 on Saturday; the keynote is at 9:30.",
+      "url": null,
+      "sources": [
+        "m094",
+        "m134"
+      ],
+      "people": [
+        "Ines",
+        "Priyanka"
+      ],
+      "as_of": "2026-11-03T08:22:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Which room is the keynote in?",
+      "answer": "The Drum Hall, the big main room, which seats 220.",
+      "url": null,
+      "sources": [
+        "m020",
+        "m022",
+        "m145"
+      ],
+      "people": [
+        "Ines",
+        "Tobias",
+        "Greta"
+      ],
+      "as_of": "2026-11-04T14:27:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Where do the workshops go?",
+      "answer": "In the Dye Room (ground floor, step free). The Loft is off limits because it is stairs only and the lift is out of action.",
+      "url": null,
+      "sources": [
+        "m075",
+        "m077",
+        "m098"
+      ],
+      "people": [
+        "Tobias",
+        "Ines"
+      ],
+      "as_of": "2026-10-28T10:19:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the lunch plan?",
+      "answer": "Boxed lunches from Saltmarsh Kitchen on both days plus a soup urn; the hot buffet was dropped as it does not fit the £2,400 budget. Final order is 210 boxes Saturday and 190 Sunday.",
+      "url": null,
+      "sources": [
+        "m106",
+        "m148",
+        "m149"
+      ],
+      "people": [
+        "Marta",
+        "Yusuf"
+      ],
+      "as_of": "2026-11-05T09:52:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Where do dietary requirements go?",
+      "answer": "Send them to Yusuf. Vegetarian is the default box.",
+      "url": null,
+      "sources": [
+        "m108"
+      ],
+      "people": [
+        "Yusuf"
+      ],
+      "as_of": "2026-10-29T11:10:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "What is the spending approval rule?",
+      "answer": "Anything over £150 must be cleared with Dev before it is bought, not after.",
+      "url": null,
+      "sources": [
+        "m035"
+      ],
+      "people": [
+        "Dev"
+      ],
+      "as_of": "2026-10-21T10:30:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Who is responsible for what?",
+      "answer": "Tobias venue, Ines programme and speakers, Dev money, Yusuf food, Callum AV, Greta registration and comms, Olu sponsors, Bex signage, Priyanka volunteers.",
+      "url": null,
+      "sources": [
+        "m031"
+      ],
+      "people": [
+        "Marta"
+      ],
+      "as_of": "2026-10-21T09:03:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Who runs the volunteer rota?",
+      "answer": "Priyanka. Send her your availability.",
+      "url": null,
+      "sources": [
+        "m100",
+        "m101",
+        "m102"
+      ],
+      "people": [
+        "Henrik",
+        "Priyanka",
+        "Marta"
+      ],
+      "as_of": "2026-10-28T11:55:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "When can we get into the venue to set up?",
+      "answer": "From 4pm on Friday 13 November, not before.",
+      "url": null,
+      "sources": [
+        "m079",
+        "m164"
+      ],
+      "people": [
+        "Tobias",
+        "Marta"
+      ],
+      "as_of": "2026-11-09T08:45:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Where is the registration desk and where do sponsor stands go?",
+      "answer": "The registration desk is in the foyer, left of the main doors. Sponsor stands are also in the foyer.",
+      "url": null,
+      "sources": [
+        "m040",
+        "m116",
+        "m117"
+      ],
+      "people": [
+        "Tobias",
+        "Olu"
+      ],
+      "as_of": "2026-10-30T10:41:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the latest floor plan?",
+      "answer": "Tannery Hall floor plan rev B.pdf, with stands and the registration desk marked. Use it instead of the old plan.",
+      "url": "https://share.example/f/floorplan-b7n0",
+      "sources": [
+        "m117"
+      ],
+      "people": [
+        "Tobias"
+      ],
+      "as_of": "2026-10-30T10:41:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "Who is providing AV and what is hired?",
+      "answer": "Brightwire AV: 2 radio mics and a projector for the Drum Hall.",
+      "url": null,
+      "sources": [
+        "m063"
+      ],
+      "people": [
+        "Callum"
+      ],
+      "as_of": "2026-10-23T11:02:00Z"
+    },
+    {
+      "kind": "answer",
+      "question": "When do speakers send their slides?",
+      "answer": "To Ines by Friday 6 November; no slides, no clicker.",
+      "url": null,
+      "sources": [
+        "m109"
+      ],
+      "people": [
+        "Ines"
+      ],
+      "as_of": "2026-10-29T11:14:00Z"
+    },
+    {
+      "kind": "file",
+      "question": "Where is the speaker list?",
+      "answer": "Speaker list.docx has the speakers' bios and who needs what.",
+      "url": "https://share.example/d/speakers-k2w6",
+      "sources": [
+        "m110"
+      ],
+      "people": [
+        "Ines"
+      ],
+      "as_of": "2026-10-29T11:16:00Z"
+    }
+  ],
+  "gaps": [
+    {
+      "question": "Is there parking at the hall for volunteers?",
+      "sources": [
+        "m027"
+      ]
+    },
+    {
+      "question": "What is the wifi situation at the hall (can sponsors run demos)?",
+      "sources": [
+        "m081"
+      ]
+    },
+    {
+      "question": "Do we have a first aider on site both days?",
+      "sources": [
+        "m129"
+      ]
+    },
+    {
+      "question": "Who is picking up the keynote speaker from the station on Saturday morning, or is she making her own way?",
+      "sources": [
+        "m111"
+      ]
+    }
+  ],
+  "dropped": []
+}
