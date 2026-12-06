@@ -1,0 +1,11 @@
+[package]
+name = "oc-librarian"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+oc-irc = { version = "0.1.0", path = "../irc" }
+oc-knowledge = { version = "0.1.0", path = "../knowledge" }
+thiserror = "2.0.21"
+time = { version = "0.3.55", features = ["parsing"] }
+tracing = "0.1.44"

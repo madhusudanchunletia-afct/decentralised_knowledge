@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/irc", "crates/knowledge", "crates/librarian", "apps/cli"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"

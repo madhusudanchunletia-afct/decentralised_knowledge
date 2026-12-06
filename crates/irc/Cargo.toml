@@ -1,0 +1,13 @@
+[package]
+name = "oc-irc"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+rustls-pki-types = "1.16.0"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["net", "io-util", "time", "rt", "macros"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["aws-lc-rs", "tls12"] }
+tracing = "0.1.44"
+webpki-roots = "1.0.12"

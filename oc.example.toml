@@ -1,0 +1,24 @@
+# Copy to oc.toml and edit. Run with: oc run
+
+# A name for the IRC network. Everything stored is scoped to it.
+network = "example"
+# One SQLite file holds this community's history. It never leaves this machine.
+database = "community.sqlite3"
+
+[server]
+host = "irc.example.org"
+port = 6697
+tls = true
+
+[bot]
+nick = "librarian"
+# Optional services account. Put the password in the OC_SASL_PASSWORD
+# environment variable, not in this file.
+# account = "librarian"
+
+# Channels to join. Nothing is stored unless a channel says index = true,
+# and you should only say so with the agreement of that channel's operators.
+[channels."#example"]
+index = true
+retention_days = 365   # omit to keep messages until they are removed
+index_bots = false     # skip messages from other bots
