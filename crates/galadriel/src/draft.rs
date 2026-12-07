@@ -1,7 +1,7 @@
 //! Turning a transcript into draft cards: the prompt given to the model, and
 //! the checks applied to whatever comes back.
 
-use crate::card::{Card, Draft, Dropped, Gap, Kind, Proposal};
+use crate::card::{Card, Draft, Dropped, Gap, Kind, Person, Proposal};
 use crate::transcript::Transcript;
 
 pub const SYSTEM: &str = "\
@@ -111,10 +111,11 @@ pub fn ground(proposal: Proposal, t: &Transcript) -> Draft {
             _ => {}
         }
 
-        let mut people: Vec<String> = Vec::new();
+        let mut people: Vec<Person> = Vec::new();
         for m in &cited {
-            if !people.contains(&m.author) {
-                people.push(m.author.clone());
+            let id = m.author_id.clone().unwrap_or_else(|| m.author.clone());
+            if !people.iter().any(|p| p.id == id) {
+                people.push(Person { id, name: m.author.clone() });
             }
         }
         let as_of = cited.iter().map(|m| m.ts.as_str()).max().unwrap_or("").to_string();
@@ -151,6 +152,7 @@ mod tests {
             id: id.into(),
             ts: ts.into(),
             author: author.into(),
+            author_id: None,
             thread: None,
             text: text.into(),
             links: url
@@ -195,7 +197,8 @@ mod tests {
         let d = ground(p, &chat());
         assert_eq!(d.cards.len(), 1);
         assert_eq!(d.cards[0].sources, ["m1", "m2"]);
-        assert_eq!(d.cards[0].people, ["Asha", "Ben"]);
+        let names: Vec<&str> = d.cards[0].people.iter().map(|p| p.name.as_str()).collect();
+        assert_eq!(names, ["Asha", "Ben"]);
         assert_eq!(d.cards[0].as_of, "2026-03-03T10:00:00Z");
     }
 

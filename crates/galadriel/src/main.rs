@@ -41,6 +41,16 @@ enum Command {
     Score { draft: PathBuf, key: PathBuf },
     /// Check that a simulation's answer key is consistent with its transcript.
     Check { sim: PathBuf },
+    /// Run the Google Chat app: receive events and draft cards on a schedule.
+    Serve {
+        #[arg(short, long, default_value = "galadriel.toml")]
+        config: PathBuf,
+    },
+    /// Check each Google and Gemini credential in turn and say what fails.
+    Doctor {
+        #[arg(short, long, default_value = "galadriel.toml")]
+        config: PathBuf,
+    },
     /// Score every simulation in a directory. Drafts are read from
     /// <drafts>/<simulation name>.json.
     Eval {
@@ -51,6 +61,7 @@ enum Command {
 }
 
 fn main() -> anyhow::Result<()> {
+    tracing_subscriber::fmt().with_writer(std::io::stderr).init();
     match Cli::parse().command {
         Command::Prompt { transcript } => {
             let t = Transcript::load(&transcript)?;
@@ -72,6 +83,8 @@ fn main() -> anyhow::Result<()> {
             print_detail(&report);
         }
         Command::Check { sim } => check(&sim)?,
+        Command::Serve { config } => galadriel::serve::serve(&config)?,
+        Command::Doctor { config } => galadriel::serve::doctor(&config)?,
         Command::Eval { sims, drafts } => eval(&sims, &drafts)?,
     }
     Ok(())

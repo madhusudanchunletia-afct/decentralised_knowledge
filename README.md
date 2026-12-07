@@ -18,7 +18,8 @@ answer key, so the drafting can be scored without a model judging itself.
 
 | Path | Contents |
 |---|---|
-| `crates/galadriel` | Neutral message format, drafting instructions, grounding checks, scorer, card store |
+| `crates/galadriel` | Neutral message format, drafting, grounding checks, scorer, card store, the app's behaviour and the Google Chat adapter |
+| [`docs/google-chat-setup.md`](docs/google-chat-setup.md) | How to put it into a Google Chat space |
 | `sims/` | Simulated chats with answer keys; [`sims/FORMAT.md`](sims/FORMAT.md) describes them |
 | `results/standin/` | Drafts from a stand-in drafter, for comparison |
 
@@ -57,12 +58,23 @@ Read these as an upper bound. The chats and the drafts both come from Claude
 models, simulated chat is tidier than real chat, and nothing here says
 whether people will approve cards or use them.
 
+### The Google Chat app
+
+`galadriel serve` runs Galadriel as a Google Chat app. A space adds it; it
+introduces itself, reads what is said from then on, posts draft cards with
+Approve and Reject buttons, and answers questions from approved cards. It
+stores cards, not messages. The setup guide lists every step and who does it.
+
+The app has not been run against Google yet: there are no credentials. Its
+behaviour is tested against a fake chat service, and its HTTP client against
+a local stand-in for Google's API. `galadriel doctor` checks each real
+credential when they arrive.
+
 ### Not built yet
 
-- Any connection to Google Chat. Transcripts are files.
-- Posting cards for approval; the approval rules exist only in the store.
+- Live delivery of every message. The app checks each space on a schedule.
+- Editing a card through a form; it is done with a typed command.
 - Chats too long for one model call.
-- Detecting that a new card should replace an approved one.
 
 ## The IRC librarian
 

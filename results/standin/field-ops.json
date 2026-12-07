@@ -10,8 +10,14 @@
         "m013"
       ],
       "people": [
-        "Nadia",
-        "Tomas"
+        {
+          "id": "Nadia",
+          "name": "Nadia"
+        },
+        {
+          "id": "Tomas",
+          "name": "Tomas"
+        }
       ],
       "as_of": "2026-03-04T10:40:00Z"
     },
@@ -26,9 +32,18 @@
         "m071"
       ],
       "people": [
-        "Marguerite",
-        "Nadia",
-        "Ife"
+        {
+          "id": "Marguerite",
+          "name": "Marguerite"
+        },
+        {
+          "id": "Nadia",
+          "name": "Nadia"
+        },
+        {
+          "id": "Ife",
+          "name": "Ife"
+        }
       ],
       "as_of": "2026-03-13T09:10:00Z"
     },
@@ -43,8 +58,14 @@
         "m111"
       ],
       "people": [
-        "Lucia",
-        "Tomas"
+        {
+          "id": "Lucia",
+          "name": "Lucia"
+        },
+        {
+          "id": "Tomas",
+          "name": "Tomas"
+        }
       ],
       "as_of": "2026-03-19T11:33:00Z"
     },
@@ -59,8 +80,14 @@
         "m103"
       ],
       "people": [
-        "Lucia",
-        "Kwabena"
+        {
+          "id": "Lucia",
+          "name": "Lucia"
+        },
+        {
+          "id": "Kwabena",
+          "name": "Kwabena"
+        }
       ],
       "as_of": "2026-03-18T09:27:00Z"
     },
@@ -74,7 +101,10 @@
         "m132"
       ],
       "people": [
-        "Lucia"
+        {
+          "id": "Lucia",
+          "name": "Lucia"
+        }
       ],
       "as_of": "2026-03-24T15:00:00Z"
     },
@@ -89,8 +119,14 @@
         "m119"
       ],
       "people": [
-        "Bram",
-        "Ife"
+        {
+          "id": "Bram",
+          "name": "Bram"
+        },
+        {
+          "id": "Ife",
+          "name": "Ife"
+        }
       ],
       "as_of": "2026-03-23T08:56:00Z"
     },
@@ -104,7 +140,10 @@
         "m130"
       ],
       "people": [
-        "Bram"
+        {
+          "id": "Bram",
+          "name": "Bram"
+        }
       ],
       "as_of": "2026-03-24T11:08:00Z"
     },
@@ -118,8 +157,14 @@
         "m090"
       ],
       "people": [
-        "Ife",
-        "Nadia"
+        {
+          "id": "Ife",
+          "name": "Ife"
+        },
+        {
+          "id": "Nadia",
+          "name": "Nadia"
+        }
       ],
       "as_of": "2026-03-17T10:12:00Z"
     },
@@ -133,7 +178,10 @@
         "m117"
       ],
       "people": [
-        "Solveig"
+        {
+          "id": "Solveig",
+          "name": "Solveig"
+        }
       ],
       "as_of": "2026-03-20T10:31:00Z"
     },
@@ -148,7 +196,10 @@
         "m111"
       ],
       "people": [
-        "Tomas"
+        {
+          "id": "Tomas",
+          "name": "Tomas"
+        }
       ],
       "as_of": "2026-03-19T11:33:00Z"
     },
@@ -161,7 +212,10 @@
         "m033"
       ],
       "people": [
-        "Solveig"
+        {
+          "id": "Solveig",
+          "name": "Solveig"
+        }
       ],
       "as_of": "2026-03-06T10:10:00Z"
     },
@@ -177,7 +231,10 @@
         "m123"
       ],
       "people": [
-        "Bram"
+        {
+          "id": "Bram",
+          "name": "Bram"
+        }
       ],
       "as_of": "2026-03-23T10:14:00Z"
     },
@@ -195,7 +252,10 @@
         "m094"
       ],
       "people": [
-        "Solveig"
+        {
+          "id": "Solveig",
+          "name": "Solveig"
+        }
       ],
       "as_of": "2026-03-17T12:50:00Z"
     },
@@ -210,7 +270,10 @@
         "m137"
       ],
       "people": [
-        "Nadia"
+        {
+          "id": "Nadia",
+          "name": "Nadia"
+        }
       ],
       "as_of": "2026-03-26T09:08:00Z"
     },
@@ -226,8 +289,14 @@
         "m082"
       ],
       "people": [
-        "Bram",
-        "Tomas"
+        {
+          "id": "Bram",
+          "name": "Bram"
+        },
+        {
+          "id": "Tomas",
+          "name": "Tomas"
+        }
       ],
       "as_of": "2026-03-18T08:15:00Z"
     },
@@ -241,8 +310,14 @@
         "m126"
       ],
       "people": [
-        "Marguerite",
-        "Bram"
+        {
+          "id": "Marguerite",
+          "name": "Marguerite"
+        },
+        {
+          "id": "Bram",
+          "name": "Bram"
+        }
       ],
       "as_of": "2026-03-24T09:12:00Z"
     },
@@ -256,7 +331,10 @@
         "m032"
       ],
       "people": [
-        "Tomas"
+        {
+          "id": "Tomas",
+          "name": "Tomas"
+        }
       ],
       "as_of": "2026-03-06T09:36:00Z"
     },
@@ -270,8 +348,14 @@
         "m130"
       ],
       "people": [
-        "Ife",
-        "Bram"
+        {
+          "id": "Ife",
+          "name": "Ife"
+        },
+        {
+          "id": "Bram",
+          "name": "Bram"
+        }
       ],
       "as_of": "2026-03-24T11:08:00Z"
     }

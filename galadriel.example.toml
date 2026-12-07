@@ -1,0 +1,29 @@
+# Copy to galadriel.toml and edit. Check it with: galadriel doctor
+# Then run: galadriel serve
+#
+# The Gemini API key is read from the GEMINI_API_KEY environment variable,
+# never from this file.
+
+# One SQLite file holds the cards. No chat messages are stored.
+database = "galadriel.sqlite3"
+
+# Key file of the Chat app's service account. Keep it out of version control.
+service_account_key = "galadriel-key.json"
+
+# The Pub/Sub subscription Google Chat delivers this app's events to.
+subscription = "projects/YOUR-PROJECT/subscriptions/galadriel-events"
+
+# Gemini model that drafts cards. Remove the line to run without drafting.
+gemini_model = "YOUR-GEMINI-MODEL"
+
+# The app's name as set in the Google Chat configuration.
+name = "Galadriel"
+
+# How often each space is checked for new messages, in minutes.
+sync_minutes = 60
+# How far back each drafting pass reads, in days.
+window_days = 14
+# Drafting waits for at least this many new messages.
+min_new_messages = 10
+# Most draft cards posted to a space in one pass.
+max_cards_per_sync = 5

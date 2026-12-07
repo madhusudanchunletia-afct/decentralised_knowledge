@@ -19,7 +19,12 @@ pub struct Msg {
     pub id: String,
     /// RFC 3339 timestamp. These sort correctly as text when all are in UTC.
     pub ts: String,
+    /// Display name of the sender.
     pub author: String,
+    /// The platform's stable id for the sender, where it has one. Approval
+    /// is tied to this, because display names can be changed or copied.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub author_id: Option<String>,
     #[serde(default)]
     pub thread: Option<String>,
     pub text: String,

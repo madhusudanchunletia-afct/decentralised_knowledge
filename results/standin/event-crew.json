@@ -10,8 +10,14 @@
         "m003"
       ],
       "people": [
-        "Marta",
-        "Tobias"
+        {
+          "id": "Marta",
+          "name": "Marta"
+        },
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        }
       ],
       "as_of": "2026-10-19T08:57:00Z"
     },
@@ -25,7 +31,10 @@
         "m088"
       ],
       "people": [
-        "Dev"
+        {
+          "id": "Dev",
+          "name": "Dev"
+        }
       ],
       "as_of": "2026-10-27T09:52:00Z"
     },
@@ -40,8 +49,14 @@
         "m119"
       ],
       "people": [
-        "Dev",
-        "Yusuf"
+        {
+          "id": "Dev",
+          "name": "Dev"
+        },
+        {
+          "id": "Yusuf",
+          "name": "Yusuf"
+        }
       ],
       "as_of": "2026-10-30T13:36:00Z"
     },
@@ -54,7 +69,10 @@
         "m086"
       ],
       "people": [
-        "Dev"
+        {
+          "id": "Dev",
+          "name": "Dev"
+        }
       ],
       "as_of": "2026-10-27T09:45:00Z"
     },
@@ -67,7 +85,10 @@
         "m127"
       ],
       "people": [
-        "Ines"
+        {
+          "id": "Ines",
+          "name": "Ines"
+        }
       ],
       "as_of": "2026-11-02T10:38:00Z"
     },
@@ -81,8 +102,14 @@
         "m134"
       ],
       "people": [
-        "Ines",
-        "Priyanka"
+        {
+          "id": "Ines",
+          "name": "Ines"
+        },
+        {
+          "id": "Priyanka",
+          "name": "Priyanka"
+        }
       ],
       "as_of": "2026-11-03T08:22:00Z"
     },
@@ -97,9 +124,18 @@
         "m145"
       ],
       "people": [
-        "Ines",
-        "Tobias",
-        "Greta"
+        {
+          "id": "Ines",
+          "name": "Ines"
+        },
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        },
+        {
+          "id": "Greta",
+          "name": "Greta"
+        }
       ],
       "as_of": "2026-11-04T14:27:00Z"
     },
@@ -114,8 +150,14 @@
         "m098"
       ],
       "people": [
-        "Tobias",
-        "Ines"
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        },
+        {
+          "id": "Ines",
+          "name": "Ines"
+        }
       ],
       "as_of": "2026-10-28T10:19:00Z"
     },
@@ -130,8 +172,14 @@
         "m149"
       ],
       "people": [
-        "Marta",
-        "Yusuf"
+        {
+          "id": "Marta",
+          "name": "Marta"
+        },
+        {
+          "id": "Yusuf",
+          "name": "Yusuf"
+        }
       ],
       "as_of": "2026-11-05T09:52:00Z"
     },
@@ -144,7 +192,10 @@
         "m108"
       ],
       "people": [
-        "Yusuf"
+        {
+          "id": "Yusuf",
+          "name": "Yusuf"
+        }
       ],
       "as_of": "2026-10-29T11:10:00Z"
     },
@@ -157,7 +208,10 @@
         "m035"
       ],
       "people": [
-        "Dev"
+        {
+          "id": "Dev",
+          "name": "Dev"
+        }
       ],
       "as_of": "2026-10-21T10:30:00Z"
     },
@@ -170,7 +224,10 @@
         "m031"
       ],
       "people": [
-        "Marta"
+        {
+          "id": "Marta",
+          "name": "Marta"
+        }
       ],
       "as_of": "2026-10-21T09:03:00Z"
     },
@@ -185,9 +242,18 @@
         "m102"
       ],
       "people": [
-        "Henrik",
-        "Priyanka",
-        "Marta"
+        {
+          "id": "Henrik",
+          "name": "Henrik"
+        },
+        {
+          "id": "Priyanka",
+          "name": "Priyanka"
+        },
+        {
+          "id": "Marta",
+          "name": "Marta"
+        }
       ],
       "as_of": "2026-10-28T11:55:00Z"
     },
@@ -201,8 +267,14 @@
         "m164"
       ],
       "people": [
-        "Tobias",
-        "Marta"
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        },
+        {
+          "id": "Marta",
+          "name": "Marta"
+        }
       ],
       "as_of": "2026-11-09T08:45:00Z"
     },
@@ -217,8 +289,14 @@
         "m117"
       ],
       "people": [
-        "Tobias",
-        "Olu"
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        },
+        {
+          "id": "Olu",
+          "name": "Olu"
+        }
       ],
       "as_of": "2026-10-30T10:41:00Z"
     },
@@ -231,7 +309,10 @@
         "m117"
       ],
       "people": [
-        "Tobias"
+        {
+          "id": "Tobias",
+          "name": "Tobias"
+        }
       ],
       "as_of": "2026-10-30T10:41:00Z"
     },
@@ -244,7 +325,10 @@
         "m063"
       ],
       "people": [
-        "Callum"
+        {
+          "id": "Callum",
+          "name": "Callum"
+        }
       ],
       "as_of": "2026-10-23T11:02:00Z"
     },
@@ -257,7 +341,10 @@
         "m109"
       ],
       "people": [
-        "Ines"
+        {
+          "id": "Ines",
+          "name": "Ines"
+        }
       ],
       "as_of": "2026-10-29T11:14:00Z"
     },
@@ -270,7 +357,10 @@
         "m110"
       ],
       "people": [
-        "Ines"
+        {
+          "id": "Ines",
+          "name": "Ines"
+        }
       ],
       "as_of": "2026-10-29T11:16:00Z"
     }

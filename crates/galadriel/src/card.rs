@@ -40,6 +40,14 @@ pub struct Proposal {
     pub gaps: Vec<Gap>,
 }
 
+/// Someone quoted in a card.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Person {
+    /// Stable id on the chat platform, or the display name where there is none.
+    pub id: String,
+    pub name: String,
+}
+
 /// A card whose every claim of provenance has been checked against the
 /// transcript.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -51,7 +59,7 @@ pub struct Card {
     /// Ids of the messages the card is drawn from.
     pub sources: Vec<String>,
     /// Authors of those messages: the people who must approve the card.
-    pub people: Vec<String>,
+    pub people: Vec<Person>,
     /// Timestamp of the newest source message.
     pub as_of: String,
 }
